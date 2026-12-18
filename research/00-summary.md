@@ -65,7 +65,7 @@ _2026-12-18, revised the same day for the founder's decisions ($14.99/$59.99, pa
    - **$1,500** of disclosed posts from about six HS football or speed micro-creators, each with their own tracking link.
    - **Go:** ≥30 paid pre-orders (≤$50 each) and ≥150 emails.
    - **Retest once:** 15–29 pre-orders.
-   - **Below that:** run the same test on runner-up A (ex-athletes in adult leagues), which uses the same engine. (Not yet confirmed by the founder.)
+   - **Below that:** stop and review the results before spending more. The founder will decide then; running the same test on runner-up A (ex-athletes in adult leagues, same engine) is the documented option.
 2. **Concierge pilot** (weeks 4–12): deliver plans by hand with a Sunday parent email, capped at 15 athletes.
    - **Build only if** ≥60% of sessions are logged, ≥40% of parents would be "very disappointed" without it, and ≥50% would keep paying after the season starts.
 3. **Build the iOS MVP with Claude Code** following [08](08-ai-build-plan.md): AI writes the code and drafts the content, and each piece has a named check before it ships.

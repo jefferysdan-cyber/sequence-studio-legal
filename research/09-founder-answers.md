@@ -14,7 +14,7 @@ _Written 2026-12-18. The founder answered seven follow-up questions. This file r
 | 6 | Scope | **Ask the sport first** ("for every athlete with a football focus"), then position, filtered into **Skill, Big Skill, Lineman** |
 | 7 | Time and money (about 10 h/week and the upfront costs) | Yes |
 
-**Follow-up answers (same day):** price → **$14.99/mo + $59.99/yr**; QB and DE → **Big Skill**; K/P → **Skill**. The founder also asked whether he needs to be certified (answered in section 1). Still open: **whether to run runner-up A if Gate 1 fails**.
+**Follow-up answers (same day):** price → **$14.99/mo + $59.99/yr**; QB and DE → **Big Skill**; K/P → **Skill**. The founder also asked whether he needs to be certified (answered in section 1). If Gate 1 fails: **revisit then** (no decision now).
 
 ## 1. Credibility: real, but say exactly what's true
 
@@ -241,6 +241,6 @@ This replaces "commission about 10 clips" in [08](08-ai-build-plan.md#exercise-d
 ## Open decisions for the founder
 
 1. ~~Price~~ **Decided 2026-12-18: $14.99/mo + $59.99/yr.** All docs updated.
-2. **If Gate 1 fails:** run the same test on runner-up A, or stop? (Unanswered.)
+2. ~~If Gate 1 fails~~ **Decided 2026-12-18: revisit after the result.** No commitment to A now; it stays the documented option.
 3. **CSCS or co-signer** (section 1). Not legally required, but recommended.
 4. ~~Position mapping~~ **Decided 2026-12-18:** QB and DE → Big Skill; K/P → Skill.

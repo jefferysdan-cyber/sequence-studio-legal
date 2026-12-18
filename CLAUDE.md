@@ -64,7 +64,7 @@ An iOS subscription app, with the parent side on the web (works on Android phone
    - Landing page, a free 2-week plan in exchange for an email, and pre-orders.
    - Traffic: $1,500 of disclosed posts from about six micro-creators (ASSUMPTION budget). The 175K lead can be one of them, ideally on a fee-plus-per-pre-order deal.
    - The landing page logs device OS (no personal data) to decide on Android later.
-   - Go: ≥30 paid $59.99 pre-orders and ≥150 parent emails. Retest once at 15–29 pre-orders. Below that, run the same test on runner-up A (**not yet confirmed by the founder**).
+   - Go: ≥30 paid $59.99 pre-orders and ≥150 parent emails. Retest once at 15–29 pre-orders. Below that, stop and review with the founder; he decides then (runner-up A is the documented option, not a commitment).
    - Full thresholds are in `research/07-app-concept.md`.
    - Note: A and B now score as a tie (`research/04b-scoring.md` addendum); the founder chose B.
 2. **Concierge pilot:** deliver plans by hand to paying families for 8 weeks, **capped at 15 athletes** (≈5 h/week).
