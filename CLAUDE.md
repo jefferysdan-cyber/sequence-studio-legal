@@ -19,12 +19,12 @@ An iOS subscription app.
 | Topic | Decision | Where |
 |---|---|---|
 | Pick | B: HS off-season plan, parent pays (founder approved) | `research/06b-pick.md` |
-| Price | **$9.99/mo, $59.99/yr, 7-day trial.** This is below Volt ($19.99/mo, $129.99/yr) and every competitor found | `research/07-app-concept.md` |
-| Distribution | **Paid micro-influencer marketing** (founder's choice). The founder no longer works at a school, so there is no team channel; never suggest promoting to a school's families | `research/07-app-concept.md` |
-| Exercise demos | **No filming. No AI-generated exercise videos** (unsafe form for teens). Prototype with free CC BY-SA 3D animations; buy a one-time licensed pack before launch | `research/08-ai-build-plan.md` |
+| Price | **$9.99/mo, $59.99/yr, 7-day trial.** Half of Volt ($19.99/mo, $129.99/yr) and below every *programmed-plan* app found. Not below TrainHeroic's $4.99/mo logger; it ties HYBRD's $59.99 discount annual. After Apple's 15%, the founder keeps $8.49 or $50.99 | `research/07-app-concept.md` |
+| Distribution | **Paid micro-influencer marketing** (founder's choice). The founder no longer works at a school, so there is no team channel; never suggest promoting to a school's families. Break-even ≈ $42 per paying parent (ASSUMPTION inputs). Every paid post carries an FTC disclosure | `research/07-app-concept.md` |
+| Exercise demos | **No filming. No AI-generated exercise videos** (unsafe form for teens). Prototype with CrossFitOS (free, CC BY-SA, credit); launch with MoveKit Complete ($399). The libraries cover 61 of 78 draft football moves; speed and agility drills are the gap (diagrams, swaps or ~10 custom clips) | `research/08-ai-build-plan.md`, `research/08a-exercise-coverage.md` |
 | AI in the build | Use AI as much as possible, **but every AI output has a named check before it ships** | `research/08-ai-build-plan.md` |
 | MVP scope | 5 features: (1) season-date plan builder, (2) workout player, (3) parent view, (4) readiness check + in-season mode, (5) Test Day. No AI chat, no nutrition, no team accounts in the MVP | `research/07-app-concept.md` |
-| Compliance | 13+ only (COPPA). General wellness only: no injury, rehab or "safe for growth plates" claims. No ad SDKs, minimal data | `research/06b-pick.md` |
+| Compliance | 13+ only (COPPA). General wellness only: no injury, rehab or "safe" claims. **No 1RM or max testing** (NSCA 2009). No ad SDKs, minimal data. Plans must pass the youth-rules validator (V1–V10) | `research/06b-pick.md`, `research/08-ai-build-plan.md` |
 
 ## Working rules (from the founder)
 
@@ -41,7 +41,9 @@ An iOS subscription app.
 - `research/01`–`06`: Round 1 (broad market scan; its pick was rejected for lack of founder fit).
 - `research/02b`–`06b`: Round 2 (niches near the founder's background, founder fit weighted 25%).
 - `research/07-app-concept.md`: the app concept (MVP, tiers, pricing, paywall, screens, retention, validation).
-- `research/08-ai-build-plan.md`: how AI is used to build it, and the check on each piece.
+- `research/08-ai-build-plan.md`: how AI is used to build it, the check on each piece, the youth-rules validator, the exercise-demo vendors.
+- `research/08a-exercise-coverage.md`: the 78-move draft football list vs. the two animation libraries.
+- `research/scripts/score2b.py`: reruns the Round 2 scores with B's reach lowered (A and B tie).
 
 ## Founder background
 
@@ -51,7 +53,9 @@ Sports management grad student, football coach (not currently at a school), PT-g
 
 1. **Validation before code:**
    - Landing page, a free 2-week plan in exchange for an email, and pre-orders.
-   - Traffic comes from a small paid micro-influencer test.
-   - Go/kill thresholds are in `research/07-app-concept.md`.
+   - Traffic: $1,500 of disclosed posts from about six micro-creators (ASSUMPTION budget).
+   - Go: ≥30 paid $59.99 pre-orders and ≥150 parent emails. Retest once at 15–29 pre-orders. Below that, run the same test on runner-up A.
+   - Full thresholds are in `research/07-app-concept.md`.
+   - Note: A and B now score as a tie (`research/04b-scoring.md` addendum); the founder chose B.
 2. **Concierge pilot:** deliver plans by hand to paying families for 8 weeks.
 3. **Only if both pass:** build the SwiftUI MVP with Claude Code (this Mac), following `research/08-ai-build-plan.md`.

@@ -33,7 +33,7 @@ _Scored 2026-12-18 from [03b-pain-points-background.md](03b-pain-points-backgrou
 | ID | Knows the buyer | Can reach them | Credibility | **Fit** |
 |---|---|---|---|---|
 | **A** Ex-athlete comeback | 8: trained adult clients as a fitness coach and PT intern | 7: gym floor, rec leagues, grad-school sports network; still cold beyond that | 8: coach and trainer title | **8** |
-| **B** HS off-season | 9: coaches HS-age athletes and talks to their parents | 8: team, parents' groups, other coaches. ⚠️ Selling to *your own* players' families may need the school/AD's OK (**ASSUMPTION**: varies by district) | 9: "a football coach built it" | **9** (8.7) |
+| **B** HS off-season | 9: coaches HS-age athletes and talks to their parents | 8 at the time: team, parents' groups, other coaches. *(2026-12-18: the founder no longer coaches at a school, so reach is now paid; rescored to 4–5 in the addendum below)* | 9: "a football coach built it" | **9** (8.7) |
 | **C** Self-scout | 10: is the user; already has tendency-report skills installed | 8: staff rooms, clinics | 9 | **9** |
 | **D** Test prep | 5: generic fitness knowledge, not fire, police or military | 4: no community access | 6: trainer, but not a firefighter | **5** |
 | **α** Midlife women | 2 | 3 | 4 | **3** |

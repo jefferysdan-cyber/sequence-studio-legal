@@ -1,6 +1,6 @@
 # Summary — Coach-built off-season plan for HS athletes (parent pays)
 
-_2026-12-18. The full trail is in [01](01-markets.md)–[06](06-pick.md) (Round 1) and [02b](02b-niches-background.md)–[06b](06b-pick.md) + [07](07-app-concept.md) (Round 2)._
+_2026-12-18, revised the same day for the founder's decisions ($9.99/$59.99, paid micro-influencers, no filming). The full trail is in [01](01-markets.md)–[06](06-pick.md) (Round 1), [02b](02b-niches-background.md)–[06b](06b-pick.md), [07](07-app-concept.md) and [08](08-ai-build-plan.md) (Round 2)._
 
 ## Market, niche and why now
 
@@ -8,7 +8,8 @@ _2026-12-18. The full trail is in [01](01-markets.md)–[06](06-pick.md) (Round 
 - **How we got here:**
   - Round 1 picked midlife women's strength (α). The founder rejected it for lack of market feel.
   - Round 2 weighted founder fit at 25%, and this niche scored #1 (7.29).
-  - On market evidence alone, α still scores higher (7.25 vs 6.75). This niche wins on distribution and credibility the founder already has as a football coach.
+  - On market evidence alone, α still scores higher (7.25 vs 6.75). This niche wins on buyer knowledge and credibility the founder has as a football coach.
+  - **Update:** with no team channel (the founder no longer coaches at a school), this niche now **ties** runner-up A (6.87–6.96 vs 7.04; [04b addendum](04b-scoring.md#addendum-2026-12-18-no-team-channel)). The founder chose this one.
 - **Why now:**
   - Parents already spend heavily on *human* performance coaching: D1 group training $179–$299/mo, Tread a parent-reported $7,500/yr, private trainers about $2,400/yr.
   - The self-serve incumbent, Volt ($129.99/yr), has no parent layer, and a 10-year user calls its tech "stagnant" (App Store, 2026-02).
@@ -36,24 +37,32 @@ _2026-12-18. The full trail is in [01](01-markets.md)–[06](06-pick.md) (Round 
 ## Free vs paid, and pricing
 
 - **Free:** an unlimited general "Foundations" plan, Test Day with shareable cards, the countdown widget and logging.
-- **Paid (Season Pass):** the sport- and position-specific plan counted back from the season date, the full parent recap with "why this is safe" notes, readiness auto-adjust and in-season mode.
-- **Price:** **$24.99/mo or $149.99/yr, 7-day trial**, started by the parent (Ask to Buy or a share link).
-  - Volt is $19.99/mo or $129.99/yr; Peak Strength is $39.99/mo; Garage Gym Athlete is $29.99/mo or $199.99/yr.
-  - Also test a **$59 one-time, 12-week pass**.
+- **Paid (Season Pass):** the sport- and position-specific plan counted back from the season date, the full parent recap (with notes on how each phase follows NSCA youth guidelines), readiness auto-adjust and in-season mode.
+- **Price:** **$9.99/mo or $59.99/yr, 7-day trial**, started by the parent (Ask to Buy or a share link).
+  - The founder keeps $8.49 or $50.99 after Apple's 15% Small Business Program cut ([Apple](https://developer.apple.com/app-store/small-business-program/)).
+  - Volt is $19.99/mo or $129.99/yr; Nonstop $19.99 or $99.99; Garage Gym Athlete $29.99 or $199.99; Peak $39.99/mo.
+  - Not the cheapest of everything: TrainHeroic's logger is $4.99/mo (programs extra), and HYBRD has a $59.99 discount annual.
+- **Exercise demos:** licensed 3D animations, no filming and no AI-generated video ([08](08-ai-build-plan.md)).
 
 ## Biggest risks
 
 1. **Volt already sells sport-specific teen plans** cheaply. The wedge (parent layer + a named coach + season date) is unproven.
-2. **Parents pay for *humans*, not apps.** Many commenters say teens need in-person coaching.
-3. **Churn at season start.** In-season, the school team runs lifts.
-4. **Thin evidence:** 10 quotes, mostly from baseball parents; football parents are barely represented.
-5. **Minors:** a 13+ gate, teen-privacy rules, no injury or medical claims, and the AD's OK to market to your own school's families.
+2. **Parents pay for *humans*, not apps.** Many commenters say teens need in-person coaching. The NSCA also recommends qualified adult supervision, which an app can't provide.
+3. **Low price plus paid reach is tight.**
+   - A paying parent nets ≈$42 in year 1 (**ASSUMPTION** mix and lifetime).
+   - A median fitness TikTok post costs about $250 ([Kolect](https://www.kolect.ai/guides/influencer-rates)), so each post needs ≥6 paying parents to break even.
+4. **Churn at season start.** In-season, the school team runs lifts.
+5. **Thin evidence:** 10 quotes, mostly from baseball parents; football parents are barely represented.
+6. **Minors and ads:** a 13+ gate, teen-privacy rules, no injury or safety claims, and FTC disclosure on every paid creator post.
 
 ## Next 3 steps
 
-1. **Get permission** (this week): ask your AD whether you can promote to your own school's families, or plan to exclude your roster.
-2. **Landing page + pre-sale** (weeks 1–3): a free 2-week Foundations plan for an email, and pre-orders at three price points, spread through ≥3 *other* teams' coaches and parent groups.
-   - **Go:** ≥150 emails, ≥10 paid pre-orders, ≥2 coaches referring.
+1. **Paid creator test + pre-sale** (weeks 1–3).
+   - A landing page with a free 2-week Foundations plan for a parent's email, and a $59.99 "Founding family" pre-order (refundable).
+   - **$1,500** of disclosed posts from about six HS football or speed micro-creators, each with their own tracking link.
+   - **Go:** ≥30 paid pre-orders (≤$50 each) and ≥150 emails.
+   - **Retest once:** 15–29 pre-orders.
    - **Below that:** run the same test on runner-up A (ex-athletes in adult leagues), which uses the same engine.
-3. **Concierge pilot** (weeks 4–12): deliver plans by hand with a Sunday parent email.
-   - **Build the iOS MVP only if** ≥60% of sessions are logged and ≥40% of parents would be "very disappointed" without it.
+2. **Concierge pilot** (weeks 4–12): deliver plans by hand with a Sunday parent email.
+   - **Build only if** ≥60% of sessions are logged, ≥40% of parents would be "very disappointed" without it, and ≥50% would keep paying after the season starts.
+3. **Build the iOS MVP with Claude Code** following [08](08-ai-build-plan.md): AI writes the code and drafts the content, and each piece has a named check before it ships.
