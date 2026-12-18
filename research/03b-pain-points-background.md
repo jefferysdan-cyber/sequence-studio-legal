@@ -176,7 +176,7 @@ A pure app competes against a strong "teen lifting needs a human" norm.
 | "doesnt even track your acfts from years ago everytime i log on my history disappears" | 2026-07-03 |
 | "I lost all my records and scores because it's behind a subscription based paywall. If I was a one time fee then I would be more understanding" | 2025-06-09 |
 
-**Structural flaw.** Users want this to be a **one-time** purchase ("If [it] was a one time fee…"). Vendor prices confirm it: MTI CPAT plan $39, Prepterminal $68, Domex 12-week $119–$139 (one-time), with subscriptions at MTI $35/mo and FDX $27/mo. Use ends at test day.
+**Structural flaw.** Users want this to be a **one-time** purchase ("If [it] was a one time fee…"). Vendor prices confirm it: MTI one-time plans $39–$99, Prepterminal $68, Domex 12-week $119 (one-time), with subscriptions at MTI $35/mo and FDX $27/mo. Use ends at test day.
 
 ---
 

@@ -144,9 +144,9 @@ It stays in for scoring so the 25% founder-fit weight is tested honestly. **Expe
 | "Tips for CPAT after failing by 10 seconds" (later: "I passed it today with a time of 9 minutes 20") | [r/firefighter](https://www.reddit.com/r/firefighter/comments/1ohefkd/) | ≈2025-10 |
 
 **WTP evidence (prices are mostly one-time):**
-- MTI CPAT plan $39; MTI subscription $35/mo.
+- MTI one-time plans $39–$99 (e.g., Fire Academy 7-Week); MTI subscription $35/mo.
 - FDX $27/mo.
-- Domex 12-week plan $119–$139.
+- Domex 12-week plan $119.
 - Prepterminal police prep $68.
 - Great North $39.
 - CPAT test fees $60–$180 per attempt.
