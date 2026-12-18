@@ -260,5 +260,7 @@ This replaces "commission about 10 clips" in [08](08-ai-build-plan.md#exercise-d
 1. ~~Price~~ **Decided 2026-12-18: $14.99/mo + $59.99/yr.** All docs updated.
 2. ~~If Gate 1 fails~~ **Decided 2026-12-18: revisit after the result.** No commitment to A now; it stays the documented option.
 3. ~~CSCS or co-signer~~ **Decided 2026-12-18:** no certification for the founder; his fiancée (certified personal trainer) reviews and co-signs.
-5. **Insurance** (section 2): not legally required; the founder is unsure. Recommended before the concierge pilot. Without it, Gate 1 gives away no workouts.
 4. ~~Position mapping~~ **Decided 2026-12-18:** QB and DE → Big Skill; K/P → Skill.
+5. **Insurance** (section 2): not legally required; the founder will decide later (2026-12-18). Recommended before the concierge pilot. Without it, Gate 1 gives away no workouts.
+6. **Reviewer credential** (section 1): pending. The founder can't access the certificate yet (2026-12-18). Before her name appears on any page, record the certifying body, whether it is NCCA-accredited, and the expiry date.
+7. ~~Heat cutoff~~ **Decided 2026-12-18:** no temperature cutoff; a heat and water reminder on every outdoor session (S6 in `08-ai-build-plan.md`, wording adapted from the CDC).
