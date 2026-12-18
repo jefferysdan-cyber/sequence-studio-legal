@@ -1,6 +1,6 @@
 # Phase 7 — App concept: HS off-season athlete plan (parent pays)
 
-_Written 2026-12-18 after the founder approved pick B in [06b-pick.md](06b-pick.md). Revised the same day for the founder's decisions: $9.99/$59.99 pricing, paid micro-influencers as the channel, no studio filming. Revised again for the founder's answers in [09](09-founder-answers.md): sport-first onboarding with three football position groups, a web parent view, founder-filmed gap drills, and a capped concierge pilot. Competitor prices come from [05b-competitors.md](05b-competitors.md)._
+_Written 2026-12-18 after the founder approved pick B in [06b-pick.md](06b-pick.md). Revised the same day for the founder's decisions: $14.99/$59.99 pricing (changed from $9.99/mo on 2026-12-18), paid micro-influencers as the channel, no studio filming. Revised again for the founder's answers in [09](09-founder-answers.md): sport-first onboarding with three football position groups, a web parent view, founder-filmed gap drills, and a capped concierge pilot. Competitor prices come from [05b-competitors.md](05b-competitors.md)._
 
 ## Value prop
 
@@ -85,12 +85,12 @@ Season ends → new off-season block for next year (or next sport)
 
 ## Pricing
 
-_Founder decision, 2026-12-18: price below Volt and the other programmed-plan apps._
+_Founder decision, 2026-12-18: price below Volt and the other programmed-plan apps. Changed the same day from $9.99/mo to **$14.99/mo**; the annual price stays $59.99._
 
 | Plan | Price | Apple's cut | Founder keeps (per payment) |
 |---|---|---|---|
-| **Monthly** | **$9.99/mo** | 15% | **$8.49** |
-| **Annual** | **$59.99/yr** (≈$5.00/mo; 50% less than 12 × monthly) | 15% | **$50.99** |
+| **Monthly** | **$14.99/mo** | 15% | **$12.74** |
+| **Annual** | **$59.99/yr** (≈$5.00/mo; 67% less than 12 × monthly) | 15% | **$50.99** |
 | **Free trial** | **7 days**, started by the parent | — | — |
 
 **Apple's cut.** It is 15% under the App Store Small Business Program, which covers developers with up to $1M in proceeds in the prior calendar year, and new developers ([Apple](https://developer.apple.com/app-store/small-business-program/), checked 2026-12-18). The "keeps" column is before taxes and Apple's "certain taxes and adjustments."
@@ -99,10 +99,10 @@ _Founder decision, 2026-12-18: price below Volt and the other programmed-plan ap
 
 | App | Monthly | Annual | vs. us |
 |---|---|---|---|
-| **This app** | **$9.99** | **$59.99** | — |
-| Volt (main incumbent) | $19.99 | $129.99 | We're half the monthly price and 54% less per year |
+| **This app** | **$14.99** | **$59.99** | — |
+| Volt (main incumbent) | $19.99 | $129.99 | 25% less per month and 54% less per year |
 | Nonstop | $19.99 | $99.99 | Cheaper |
-| HYBRD | $14.99–$19.99 | $79.99–$119.99 (a "Secret Discount" annual at $59.99) | Cheaper on headline price; **ties** its discount annual |
+| HYBRD | $14.99–$19.99 | $79.99–$119.99 (a "Secret Discount" annual at $59.99) **Ties** its lowest monthly tier and its discount annual; cheaper than its headline annual |
 | Garage Gym Athlete | $29.99 | $199.99 | Cheaper |
 | Peak Strength | $39.99 | $299–$399.99 | Cheaper |
 | D1 Training (in person) | $179–$299 | — | A different product (a human coach) |
@@ -110,11 +110,17 @@ _Founder decision, 2026-12-18: price below Volt and the other programmed-plan ap
 **Where "cheaper than every competitor" is not quite true:**
 - **TrainHeroic Athlete Pro is $4.99/mo or $29.99/yr.** But it is a logging app; coach programs cost extra ($29.99 each on its marketplace).
 - **Volt's App Store page also lists $9.99 items** ("Sport Performance Training" $9.99/$19.99/$64.99). Their periods aren't shown; they look like legacy or regional tiers. Volt's main plan is still $19.99/mo or $129.99/yr.
-- **We're the cheapest *sport-specific, coach-written* plan with a parent view that we found.** That's the accurate claim for the landing page.
+- **HYBRD's lowest monthly tier is also $14.99.** Our monthly price ties it; it doesn't beat it.
+- **We're the cheapest *sport-specific, coach-written* plan with a parent view that we found**, and the annual plan is less than half of Volt's. That's the accurate claim for the landing page.
+
+**Why $14.99 and not $9.99** (changed 2026-12-18):
+- At $14.99, four months of monthly nets **$50.96**, almost exactly the annual's **$50.99**. So year-1 net per payer is about **$51 whatever the monthly/annual mix**, and the break-even no longer rests on the plan-mix **ASSUMPTION**. (Monthly payers who stay fewer than four months still net less.)
+- The annual becomes a strong anchor: 67% less than paying monthly for a year. Most parents should pick it, which is the plan that survives the season-start churn.
+- **Risk:** a higher monthly price may lower trial starts from parents who wanted to try one month cheaply. Unknown until there's data. Gate 1 sells only the $59.99 annual, so it doesn't test the monthly price; check monthly vs annual uptake after launch.
 
 **What the lower price costs (be honest about this):**
 - At the old draft price ($24.99/mo, $149.99/yr) the founder kept $21.24/mo or $127.49/yr.
-- The new price **keeps 60% less per payer**. That's fine with a free channel; with paid influencers it means every creator dollar has to bring in 2.5× more paying parents.
+- The new price **keeps 40% less per monthly payment and 60% less per annual payment**. That's fine with a free channel; with paid influencers it means every creator dollar has to bring in about 1.7–2.5× more paying parents.
 - See "Influencer economics" below for the break-even math.
 
 **One-time "Season Pass" test: dropped.**
@@ -124,7 +130,7 @@ _Founder decision, 2026-12-18: price below Volt and the other programmed-plan ap
 
 **Billing to a parent on iOS.**
 - For teens in Apple Family Sharing, **Ask to Buy** routes the purchase to the parent's device.
-- Also offer a "Send to parent" share link that opens the App Store or a web checkout. **ASSUMPTION:** confirm current App Store rules on linking out to web checkout before relying on it.
+- Also offer a "Send to parent" share link that opens the App Store or a web checkout. On the US storefront, Apple's Guideline 3.1.1(a) allows links to web checkout; keep in-app purchase too (3.1.3(b)). Details and the pending court case are in [09](09-founder-answers.md#5-ios-and-android-how-hard-is-it).
 
 ## Influencer economics (paid micro-creators)
 
@@ -147,19 +153,19 @@ _Founder decision, 2026-12-18: the channel is **paid micro-influencer marketing*
 
 | Input | Value | Basis |
 |---|---|---|
-| Net per monthly payer | $8.49 × **4 months** = **$33.96** | **ASSUMPTION:** one off-season. 06b expects churn at the season start |
+| Net per monthly payer | $12.74 × **4 months** = **$50.96** | **ASSUMPTION:** one off-season. 06b expects churn at the season start |
 | Net per annual payer, year 1 | **$50.99** | Renewal not counted (unknown) |
-| Plan mix | **50% monthly, 50% annual** | **ASSUMPTION** |
-| **Blended year-1 net per payer** | **≈ $42** | (33.96 + 50.99) ÷ 2 = $42.48 |
+| Plan mix | **50% monthly, 50% annual** | **ASSUMPTION**; at $14.99 the mix barely matters, because both plans net about $51 |
+| **Blended year-1 net per payer** | **≈ $51** | (50.96 + 50.99) ÷ 2 = $50.98 |
 
 **What that means per post:**
-- A **$250** post (Kolect's fitness TikTok median) has to produce **≥6 paying parents** to break even.
-- An **$850** post (Kiko's fitness-app median) has to produce **about 20**.
+- A **$250** post (Kolect's fitness TikTok median) has to produce **≥5 paying parents** to break even ($250 ÷ $50.98 = 4.9).
+- An **$850** post (Kiko's fitness-app median) has to produce **about 17**.
 - Published app benchmarks don't make this look easy. Paid-social iOS cost per install for health and fitness tracking apps is **$2–$6** ([IdeaEquity citing Admiral Media](https://ideaequity.ai/blog/cost-per-install-benchmarks-2026), 2026-08-27).
-  - At $4 per install, break-even needs **≥9.4% of installs to become paying parents** ($4 ÷ $42.48).
+  - At $4 per install, break-even needs **≥7.8% of installs to become paying parents** ($4 ÷ $50.98).
   - That bar is high. **ASSUMPTION:** consumer apps often convert low single-digit percentages of installs to paid; verify with your own pilot data.
-- **The founder's 175K-follower lead** is mid-tier, not micro: Kolect's median Instagram mid-tier post is $650, so it needs ≈16 paying parents to break even. Use it as one of the Gate 1 creators, ideally on a fee-plus-per-pre-order deal ([09](09-founder-answers.md#4-creators-the-175k-lead)).
-- **Plainly:** at $9.99/$59.99, paid acquisition only works if creators send *warm* traffic (athletes who ask a parent the same day) or if payers stay well past one off-season. Gate 1 below tests the first; the concierge pilot tests the second.
+- **The founder's 175K-follower lead** is mid-tier, not micro: Kolect's median Instagram mid-tier post is $650, so it needs ≈13 paying parents to break even ($650 ÷ $50.98). Use it as one of the Gate 1 creators, ideally on a fee-plus-per-pre-order deal ([09](09-founder-answers.md#4-creators-the-175k-lead)).
+- **Plainly:** even at $14.99/$59.99, paid acquisition only works if creators send *warm* traffic (athletes who ask a parent the same day) or if payers stay well past one off-season. Gate 1 below tests the first; the concierge pilot tests the second.
 
 ## Paywall: where and when
 

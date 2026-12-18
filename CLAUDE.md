@@ -8,7 +8,7 @@ An iOS subscription app, with the parent side on the web (works on Android phone
 
 - **Who uses and pays:** 13–18-year-old school athletes use it; **their parents pay**.
 - **What it does:** the athlete picks a **sport first** (any sport), then a position, then the **first day of the season**. The app builds a phased off-season plan counted back to that date, from **coach-written sessions** assembled by a rules engine.
-- **Football focus:** football positions map to three groups: **Skill, Big Skill, Lineman** (draft mapping in `research/09-founder-answers.md`; the founder decides QB, DE, K/P). Other sports get a general athletic plan until their own templates exist; never market it as sport-specific.
+- **Football focus:** football positions map to three groups: **Skill, Big Skill, Lineman** (Skill: WR, RB, CB, S, K/P. Big Skill: TE, LB, FB, QB, DE. Lineman: OL, DL. Founder-approved 2026-12-18). Other sports get a general athletic plan until their own templates exist; never market it as sport-specific.
 - **The weekly loop:**
   - The parent gets a weekly recap.
   - Every 4 weeks there is a Test Day.
@@ -20,8 +20,8 @@ An iOS subscription app, with the parent side on the web (works on Android phone
 | Topic | Decision | Where |
 |---|---|---|
 | Pick | B: HS off-season plan, parent pays (founder approved) | `research/06b-pick.md` |
-| Price | **$9.99/mo, $59.99/yr, 7-day trial** (current decision). **Open:** the founder asked whether $14.99/mo + $59.99/yr is better; Claude recommended it; not yet chosen. Gate 1 sells only the $59.99 annual, so it can wait. Half of Volt ($19.99/mo, $129.99/yr) and below every *programmed-plan* app found. Not below TrainHeroic's $4.99/mo logger; it ties HYBRD's $59.99 discount annual. After Apple's 15%, the founder keeps $8.49 or $50.99 | `research/07-app-concept.md` |
-| Distribution | **Paid micro-influencer marketing** (founder's choice). The founder no longer works at a school, so there is no team channel; never suggest promoting to a school's families. Break-even ≈ $42 per paying parent (ASSUMPTION inputs). Every paid post carries an FTC disclosure | `research/07-app-concept.md` |
+| Price | **$14.99/mo, $59.99/yr, 7-day trial** (founder decision 2026-12-18, changed from $9.99/mo). 25% below Volt monthly ($19.99) and 54% below its annual ($129.99). Not below TrainHeroic's $4.99/mo logger; ties HYBRD's lowest monthly ($14.99) and its $59.99 discount annual. After Apple's 15%, the founder keeps $12.74 or $50.99; four months of monthly ≈ one annual, so year-1 net ≈ $51 per payer | `research/07-app-concept.md` |
+| Distribution | **Paid micro-influencer marketing** (founder's choice). The founder no longer works at a school, so there is no team channel; never suggest promoting to a school's families. Break-even ≈ $51 per paying parent (ASSUMPTION lifetime). Every paid post carries an FTC disclosure | `research/07-app-concept.md` |
 | Exercise demos | **No studio filming. No AI-generated exercise videos** (unsafe form for teens). Prototype with CrossFitOS (free, CC BY-SA, credit); launch with MoveKit Complete ($399). The libraries cover 61 of 78 draft football moves; for the 17 gaps (mostly speed and agility), use diagrams, swaps, or **clips the founder films himself** (adults only, no school marks, a second qualified coach reviews each; AI may trim or stabilize but never alter the movement) | `research/08-ai-build-plan.md`, `research/08a-exercise-coverage.md` |
 | AI in the build | Use AI as much as possible, **but every AI output has a named check before it ships** | `research/08-ai-build-plan.md` |
 | MVP scope | 5 features: (1) season-date plan builder, (2) workout player, (3) parent view (web page), (4) readiness check + in-season mode, (5) Test Day. No AI chat, no nutrition, no team accounts in the MVP | `research/07-app-concept.md` |
@@ -52,7 +52,7 @@ An iOS subscription app, with the parent side on the web (works on Android phone
 ## Founder background
 
 - **Former D1 FBS college football coach at Temple University** (not currently at a school). In any copy, state title and years exactly; no Temple logos or implied endorsement.
-- **Not certified.** Recommended: take the CSCS ($340 member / $475 non-member) or pay a CSCS to co-sign the templates and review filmed clips.
+- **Not certified.** No US law requires a certification for this (no trainer license exists; never use the licensed title "athletic trainer"). Still recommended for trust and insurance: take the CSCS ($340 member / $475 non-member) or pay a CSCS to co-sign the templates and review filmed clips.
 - Sports management grad student, PT-gym intern, former fitness coach.
 - Runs the business through an LLC (Jefferys Ventures LLC). Pursuing his own business: **about 10 hours a week** for this, so his review time is the bottleneck. A summer 2027 launch is fine.
 - Creator lead: a former Temple player with about 175K Instagram followers (mid-tier; see `research/09-founder-answers.md`).

@@ -14,7 +14,7 @@ _Written 2026-12-18. The founder answered seven follow-up questions. This file r
 | 6 | Scope | **Ask the sport first** ("for every athlete with a football focus"), then position, filtered into **Skill, Big Skill, Lineman** |
 | 7 | Time and money (about 10 h/week and the upfront costs) | Yes |
 
-Still open (not answered): **price** ($9.99 vs $14.99 a month, see below) and **whether to run runner-up A if Gate 1 fails**.
+**Follow-up answers (same day):** price → **$14.99/mo + $59.99/yr**; QB and DE → **Big Skill**; K/P → **Skill**. The founder also asked whether he needs to be certified (answered in section 1). Still open: **whether to run runner-up A if Gate 1 fails**.
 
 ## 1. Credibility: real, but say exactly what's true
 
@@ -32,7 +32,17 @@ Still open (not answered): **price** ($9.99 vs $14.99 a month, see below) and **
 - The handbook says a stricter rule starts January 1, 2030: a degree from a CASCE-accredited program. A secondary source says the NSCA moved that date to 2036 on 2026-10-29 ([Engram Kinetics](https://www.engramkinetics.com/blog/which-nsca-certification), 2026-11-06; not checked on the NSCA's site). Either way, the current rule applies today.
 - **ASSUMPTION:** as a sports management grad student, the founder already holds a bachelor's degree, so he is eligible now.
 
-**Recommendation (pick one before Gate 2):**
+**Is certification legally required? No, as far as we found.**
+- There is **no US license for personal trainers or strength coaches**; a certification is a private credential, not a government license ([BusinessLicenseGuide](https://businesslicenseguide.com/business-types-personal-trainer/), updated 2026-10-22).
+- D.C. was the one place that once wrote trainer registration into law, and it repealed it effective July 19, 2024 ([D.C. Code § 3-1209.08](https://code.dccouncil.gov/us/dc/council/code/sections/3-1209.08), "Repealed"). Florida says personal trainers no longer register under its Health Studio Act ([FDACS](https://www.fdacs.gov/Business-Services/Health-Studios/I-am-a-personal-trainer.-Do-I-need-to-register)).
+- **What is licensed:** *athletic trainers* (injury care; for example New York from 2025-12-22) and clinical exercise physiologists (Louisiana). So never call yourself an "athletic trainer," and never assess or rehab an injury: the app already bans that.
+- **Where it still matters (not law):**
+  - **Trust and marketing.** Volt's App Store page says "Built by CSCS-certified coaches" ([05b](05b-competitors.md)). A parent comparing the two will see that line.
+  - **Insurance.** It's available without one, at a higher price: K&K charges $250/yr non-certified vs $199 certified for $1M; Insure Fitness Group says "No Specific Certification Required" (section 2).
+  - **The NSCA's youth guidance** asks for "qualified" supervision. A certified reviewer makes the "follows NSCA guidelines" note on the parent view more credible.
+- **ASSUMPTION (legal):** this is from secondary surveys plus the D.C. and Florida pages, not a 50-state legal review; include it in the lawyer review.
+
+**Recommendation (optional but worth it; pick one before Gate 2):**
 - Take the CSCS (about $340–$475 plus study time), **or**
 - pay a CSCS-certified coach to review and co-sign the templates (cost **ASSUMPTION**: get a quote). That person is also the "second qualified coach" who reviews the founder's filmed drills (section 6).
 
@@ -117,8 +127,8 @@ Plainly: the 2027 off-season is served by hand (the concierge). The app's first 
 - **Mid-tier asking prices:** median **$1,680**, 2.8× the agreed fee.
 - **Caveat:** Kolect's brands skew to tech, home and lifestyle, not sports.
 
-**The math at $9.99/$59.99:**
-- A $650 post breaks even at **≈16 paying parents** ($650 ÷ $42.48 year-1 net per payer, an **ASSUMPTION** carried over from [07](07-app-concept.md#influencer-economics-paid-micro-creators)).
+**The math at $14.99/$59.99:**
+- A $650 post breaks even at **≈13 paying parents** ($650 ÷ $50.98 year-1 net per payer, an **ASSUMPTION** carried over from [07](07-app-concept.md#influencer-economics-paid-micro-creators)).
 - Under Gate 1's ≤$50-per-pre-order rule, it needs **13 pre-orders**.
 
 **Risks:**
@@ -185,10 +195,10 @@ The new onboarding:
 1. **Sport.** Every sport is listed, so every athlete can sign up.
 2. **Position**, for football.
 3. **Position group:**
-   - **Skill:** draft WR, RB, CB, S.
-   - **Big Skill:** draft TE, LB, FB.
+   - **Skill:** WR, RB, CB, S, **K/P**.
+   - **Big Skill:** TE, LB, FB, **QB, DE**.
    - **Lineman:** OL, DL.
-   - **Founder decides:** QB, DE, K/P. Coaching staffs split these differently, so the mapping above is a draft for the founder to correct.
+   - QB, DE and K/P were placed by the founder (2026-12-18); the rest is the draft he didn't change. **ASSUMPTION:** K/P need kicking-specific work no group plan covers; their Skill plan is general speed and strength, and the app should say so.
 4. Then the season date, days per week and equipment, as before.
 
 **What non-football athletes get at MVP.** **ASSUMPTION:**
@@ -230,7 +240,7 @@ This replaces "commission about 10 clips" in [08](08-ai-build-plan.md#exercise-d
 
 ## Open decisions for the founder
 
-1. **Price.** The docs still say **$9.99/mo + $59.99/yr** (the founder's earlier choice). I recommended **$14.99/mo + $59.99/yr**: the monthly net then matches the annual net after four months, so the break-even no longer depends on the plan-mix assumption, and it is still 25% below Volt's monthly price. The founder hasn't chosen. Gate 1 sells only the $59.99 annual, so this can wait until after Gate 1.
+1. ~~Price~~ **Decided 2026-12-18: $14.99/mo + $59.99/yr.** All docs updated.
 2. **If Gate 1 fails:** run the same test on runner-up A, or stop? (Unanswered.)
-3. **CSCS or co-signer** (section 1).
-4. **The position mapping** for QB, DE and K/P (section 6).
+3. **CSCS or co-signer** (section 1). Not legally required, but recommended.
+4. ~~Position mapping~~ **Decided 2026-12-18:** QB and DE → Big Skill; K/P → Skill.

@@ -1,6 +1,6 @@
 # Summary — Coach-built off-season plan for HS athletes (parent pays)
 
-_2026-12-18, revised the same day for the founder's decisions ($9.99/$59.99, paid micro-influencers, no studio filming) and the founder's answers in [09](09-founder-answers.md). The full trail is in [01](01-markets.md)–[06](06-pick.md) (Round 1), [02b](02b-niches-background.md)–[06b](06b-pick.md), [07](07-app-concept.md), [08](08-ai-build-plan.md) and [09](09-founder-answers.md) (Round 2)._
+_2026-12-18, revised the same day for the founder's decisions ($14.99/$59.99, paid micro-influencers, no studio filming) and the founder's answers in [09](09-founder-answers.md). The full trail is in [01](01-markets.md)–[06](06-pick.md) (Round 1), [02b](02b-niches-background.md)–[06b](06b-pick.md), [07](07-app-concept.md), [08](08-ai-build-plan.md) and [09](09-founder-answers.md) (Round 2)._
 
 ## Market, niche and why now
 
@@ -38,11 +38,10 @@ _2026-12-18, revised the same day for the founder's decisions ($9.99/$59.99, pai
 
 - **Free:** an unlimited general "Foundations" plan, Test Day with shareable cards, the countdown widget and logging.
 - **Paid (Season Pass):** the sport- and position-specific plan counted back from the season date, the full parent recap (with notes on how each phase follows NSCA youth guidelines), readiness auto-adjust and in-season mode.
-- **Price:** **$9.99/mo or $59.99/yr, 7-day trial**, started by the parent (Ask to Buy or a share link).
-  - The founder keeps $8.49 or $50.99 after Apple's 15% Small Business Program cut ([Apple](https://developer.apple.com/app-store/small-business-program/)).
+- **Price:** **$14.99/mo or $59.99/yr, 7-day trial**, started by the parent (Ask to Buy or a share link). Changed from $9.99/mo on 2026-12-18: four months of monthly now nets about what the annual does, so break-even doesn't depend on the plan mix.
+  - The founder keeps $12.74 or $50.99 after Apple's 15% Small Business Program cut ([Apple](https://developer.apple.com/app-store/small-business-program/)).
   - Volt is $19.99/mo or $129.99/yr; Nonstop $19.99 or $99.99; Garage Gym Athlete $29.99 or $199.99; Peak $39.99/mo.
-  - Not the cheapest of everything: TrainHeroic's logger is $4.99/mo (programs extra), and HYBRD has a $59.99 discount annual.
-- **Price still open:** the founder asked about $14.99/mo + $59.99/yr; Claude recommended it; not yet chosen ([09](09-founder-answers.md#open-decisions-for-the-founder)).
+  - Not the cheapest of everything: TrainHeroic's logger is $4.99/mo (programs extra), and HYBRD's lowest monthly tier ($14.99) and discount annual ($59.99) tie ours.
 - **Platforms:** iPhone athlete app (87% of US teens own an iPhone, [Piper Sandler, Fall 2025](https://www.pipersandler.com/teens)); the parent side and checkout on the web. Android later, only if Gate 1 data shows demand.
 - **Exercise demos:** licensed 3D animations, plus short clips the founder films himself for the football drills the libraries miss. No AI-generated video ([08](08-ai-build-plan.md)).
 
@@ -51,8 +50,8 @@ _2026-12-18, revised the same day for the founder's decisions ($9.99/$59.99, pai
 1. **Volt already sells sport-specific teen plans** cheaply. The wedge (parent layer + a named coach + season date) is unproven.
 2. **Parents pay for *humans*, not apps.** Many commenters say teens need in-person coaching. The NSCA also recommends qualified adult supervision, which an app can't provide.
 3. **Low price plus paid reach is tight.**
-   - A paying parent nets ≈$42 in year 1 (**ASSUMPTION** mix and lifetime).
-   - A median fitness TikTok post costs about $250 ([Kolect](https://www.kolect.ai/guides/influencer-rates)), so each post needs ≥6 paying parents to break even.
+   - A paying parent nets ≈$51 in year 1 (**ASSUMPTION** lifetime).
+   - A median fitness TikTok post costs about $250 ([Kolect](https://www.kolect.ai/guides/influencer-rates)), so each post needs ≥5 paying parents to break even.
 4. **Churn at season start.** In-season, the school team runs lifts.
 5. **Thin evidence:** 10 quotes, mostly from baseball parents; football parents are barely represented.
 6. **Minors and ads:** a 13+ gate, teen-privacy rules, no injury or safety claims, and FTC disclosure on every paid creator post.

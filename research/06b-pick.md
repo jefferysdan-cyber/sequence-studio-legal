@@ -1,6 +1,6 @@
 # Phase 6b — Round 2 pick: go/no-go
 
-_Decided 2026-12-18 from [02b](02b-niches-background.md) through [05b](05b-competitors.md). Revised the same day after the founder's decisions: price $9.99/mo or $59.99/yr; channel = paid micro-influencers (the founder no longer coaches at a school). Round 1's pick is in [06-pick.md](06-pick.md)._
+_Decided 2026-12-18 from [02b](02b-niches-background.md) through [05b](05b-competitors.md). Revised the same day after the founder's decisions: price $9.99/mo or $59.99/yr (monthly later raised to $14.99, also 2026-12-18); channel = paid micro-influencers (the founder no longer coaches at a school). Round 1's pick is in [06-pick.md](06-pick.md)._
 
 ## The pick
 
@@ -25,7 +25,7 @@ _Decided 2026-12-18 from [02b](02b-niches-background.md) through [05b](05b-compe
 5. **The evidence is thin and baseball-heavy.** B rests on 10 quotes; 5 are from r/Homeplate (baseball) and 2 from r/HighSchoolFB (both from one thread). **Football-parent demand, the founder's home turf, is barely evidenced.** WTP evidence is for humans ($2,400/yr trainers), not for apps.
 6. **No free channel.**
    - The founder no longer coaches at a school, so every parent is reached through paid creators.
-   - At $9.99/$59.99, a paying parent nets ≈$42 in year 1 (**ASSUMPTION** mix and lifetime; see [07](07-app-concept.md#influencer-economics-paid-micro-creators)). So a $250 creator post must bring in ≥6 payers to break even.
+   - At $14.99/$59.99, a paying parent nets ≈$51 in year 1 (**ASSUMPTION** lifetime; see [07](07-app-concept.md#influencer-economics-paid-micro-creators)). So a $250 creator post must bring in ≥5 payers to break even.
    - Low price plus paid acquisition is the tightest combination in this project.
 7. **Compliance with minors.**
    - COPPA applies under 13, so the app is 13+ only.
@@ -33,7 +33,7 @@ _Decided 2026-12-18 from [02b](02b-niches-background.md) through [05b](05b-compe
    - No "safe for growth plates" or injury-prevention claims.
 8. **A and B are now tied** (A 7.04 vs B 6.87–6.96 after the reach change). The order flips on a 1-point move in almost any score. The choice of B rests on the founder's preference, which is a legitimate tiebreaker but not evidence.
 
-**Net.** The pain and the willingness to pay are real. The founder's credibility with the buyer is real; distribution is now paid, and at $9.99/$59.99 the margin for paid reach is thin. **Whether parents pay for an *app*, and not a person, is the open question.** Answer it with money before building.
+**Net.** The pain and the willingness to pay are real. The founder's credibility with the buyer is real; distribution is now paid, and at $14.99/$59.99 the margin for paid reach is still thin. **Whether parents pay for an *app*, and not a person, is the open question.** Answer it with money before building.
 
 ## Go/no-go gates (kill criteria)
 
