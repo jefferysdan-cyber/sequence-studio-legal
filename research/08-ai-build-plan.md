@@ -1,6 +1,6 @@
 # Phase 8: AI-assisted build plan, with a named check on every AI output
 
-_Written 2026-12-18 for the founder's request: "use AI as much as we can in the building process, but DO NOT CREATE SLOP and ALWAYS CHECK YOUR WORK." It builds on [07-app-concept.md](07-app-concept.md). Only start building after Gates 1 and 2 pass._
+_Written 2026-12-18 for the founder's request: "use AI as much as we can in the building process, but DO NOT CREATE SLOP and ALWAYS CHECK YOUR WORK." It builds on [07-app-concept.md](07-app-concept.md). Only start building after Gates 1 and 2 pass. Revised the same day for the founder's answers in [09](09-founder-answers.md): the founder films the gap drills himself, onboarding asks the sport first, football uses three position groups, and the plan engine is built from signed sessions._
 
 ## The rule
 
@@ -14,7 +14,7 @@ _Written 2026-12-18 for the founder's request: "use AI as much as we can in the 
 | # | AI job | Tool | Named check (pass rule) | Owner |
 |---|---|---|---|---|
 | 1 | **Write the iOS app** (SwiftUI, StoreKit 2, WidgetKit, the parent-link backend) | Claude Code on the founder's Mac | **Build:** `xcodebuild` succeeds with no errors.<br>**Unit tests (XCTest)** for the plan engine: the countdown from the season date, phase lengths, the in-season switch on the season date, the readiness swap and the validator (row 2). All pass on every change.<br>**Purchases:** tested in Xcode's StoreKit testing for buy, renew, cancel, refund and Ask to Buy.<br>**Screens:** simulator screenshots of every screen, reviewed by the founder.<br>**Review:** `/code-review` before each merge.<br>**TestFlight** with 3–5 pilot families before launch | Founder, with Claude Code |
-| 2 | **Draft the program templates** (JSON: phase × days/week × equipment × position), starting from the plans the founder wrote by hand in the concierge pilot | Claude Code | **Schema:** every template validates against a JSON schema.<br>**Youth-rules validator:** the rules below run as unit tests, and the build fails on any violation.<br>**Sign-off:** each template has `approved_by` and `approved_on` fields, and only signed templates ship.<br>**Changes** are reviewed as git diffs | Founder signs each one |
+| 2 | **Draft the program building blocks** (JSON): sessions and progression rules per position group (Skill, Big Skill, Lineman, general athlete) and phase, starting from the plans the founder wrote by hand in the concierge pilot. The engine assembles them into the **48 plan variants** (4 groups/tracks × 3 equipment levels × 4 day options; see [09](09-founder-answers.md#6-scope-sport-first-football-focus-three-position-groups)) | Claude Code | **Schema:** every block validates against a JSON schema.<br>**Youth-rules validator:** the rules below run as unit tests over **every one of the 48 variants across a range of season dates**, and the build fails on any violation.<br>**Sign-off:** each session and rule has `approved_by` and `approved_on` fields, and only signed blocks ship.<br>**Changes** are reviewed as git diffs | Founder signs each block (plus the CSCS co-signer, if used) |
 | 3 | **Draft coaching cues** (2–3 per exercise) and the plain-language phase notes for parents | Claude | **Claims lint** in CI. It fails on banned phrases: "prevent injury," "injury-proof," "safe for growth plates," "rehab," "treat," "diagnose," "guaranteed."<br>**Review:** the founder reads each cue while watching its clip and marks it approved | Founder |
 | 4 | **Match our exercise list to library clips** | Claude Code | **Review screen:** a debug-only screen plays every mapped clip next to its name, and the founder ticks each one.<br>**Build rule:** the build fails if any exercise in a published template has no approved clip or diagram | Founder |
 | 5 | **Draw drill diagrams** for the field drills no library covers (cones, arrows, distances) | Claude Code writes the SwiftUI drawing code from a small JSON per drill. This is deterministic code, **not** generated video | **Snapshot tests** on each diagram.<br>**Founder approval:** each one matches how the founder coaches the drill (distances, cone layout, direction) | Founder |
@@ -25,7 +25,7 @@ _Written 2026-12-18 for the founder's request: "use AI as much as we can in the 
 
 ### What AI is NOT used for (MVP)
 
-- **AI-generated exercise videos.** Teens copy what they see, and AI video still gets joints, bar paths and foot contact wrong. A wrong demo is the fastest way to teach bad form. Licensed, human-checked 3D animations only (below).
+- **AI-generated exercise videos.** Teens copy what they see, and AI video still gets joints, bar paths and foot contact wrong. A wrong demo is the fastest way to teach bad form. Licensed, human-checked 3D animations and the founder's own filmed drill clips only (below).
 - **AI plan generation at runtime.** Plans come only from signed templates plus the validator. This is the trust wedge against Volt's AI plans ([07](07-app-concept.md)).
 - **AI chat** ("can I swap this?"). Later, once the templates are proven, and only with guardrails.
 - **Nutrition advice.** Out for minors (06b).
@@ -59,7 +59,9 @@ What the app does about it (mitigations, not a fix):
 
 The parent should be told this plainly in onboarding.
 
-## Exercise demos: no filming
+## Exercise demos: licensed library, founder films the gaps
+
+No studio filming and no AI-generated video. The licensed 3D library covers the gym lifts; the founder films the football drills the libraries miss ([09](09-founder-answers.md#7-filming-the-17-gap-drills-himself)).
 
 ### Vendors, checked on their own pages (2026-12-18)
 
@@ -72,7 +74,7 @@ The earlier comparison came from MoveKit's own blog, which is vendor-written. Ev
 | GymVisual ([price rules](https://www.gymvisual.com/content/6-pricing)) | Videos $10 each (1–4), $6 each (5+) | **Not checked** | Single-clip fallback |
 | Exercise Animatic ([license](https://www.exerciseanimatic.com/license)) | **Unverified.** The pricing page returned 404 on 2026-12-18; the "$1/clip" figure comes only from MoveKit's blog | Lifetime non-exclusive commercial license; apps allowed | Fallback, after confirming the price |
 | Trainaq ([page](https://trainaq.com/exercise-videos)) | $299 one-time for 563 exercises (male) | Lifetime; no credit needed; no AI training | Alternative pack; **catalogue not checked** |
-| MoveLoops ([page](https://moveloops.com/)) | Custom clips **$59 each, 10 for $449**, delivered in 48–72 h; full library of 426 for $549 | Perpetual commercial license, 1 brand | **Commissioning missing drills** |
+| MoveLoops ([page](https://moveloops.com/)) | Custom clips **$59 each, 10 for $449**, delivered in 48–72 h; full library of 426 for $549 | Perpetual commercial license, 1 brand | **Fallback** if founder filming doesn't happen |
 
 **Style risk.** Clips from different vendors look different (character, lighting, background). **ASSUMPTION:** pick one main library for launch and fill gaps with diagrams, or with custom clips in matching style. MoveKit takes custom requests by contact; no price is published.
 
@@ -105,8 +107,13 @@ The full table is in [08a-exercise-coverage.md](08a-exercise-coverage.md). It is
 **Plan for the gaps (cheapest first):**
 1. **Agility patterns** (shuffle, carioca, backpedal, 5-10-5, sprints) → **coded cone-and-arrow diagrams** plus cues (row 5). Cost: $0. For these drills the pattern matters more than the body animation.
 2. **Swap for a covered move** where the training goal is the same. The founder decides each one; for example, trap-bar jump → squat jump, and world's greatest stretch → leg swings + 90/90.
-3. **Commission the technique drills** that need a body (A-skip, B-skip, wall drive, falling start, med-ball throws, snap-down): about 10 clips. MoveLoops charges $449 for a 10-pack (its own page); alternatively, ask MoveKit for a quote so the style matches.
-- **Founder check:** every commissioned clip is reviewed frame by frame against the founder's own coaching before it's accepted (row 4).
+3. **The founder films the technique drills** that need a body (A-skip, B-skip, wall drive, falling start, med-ball throws, snap-down, and any agility drill he prefers on video): about 10–17 short clips, $0 cash.
+   - On camera: the founder or another consenting adult, **never minors**.
+   - One consistent setup: same spot, side and front angles, 5–10-second loops, no music, logos or school marks.
+   - AI may trim, stabilize, color-match and remove backgrounds. It **never changes the movement**.
+   - Labeled "Coach drill" in the app. Real video next to 3D animation looks different; accept it.
+   - Fallback: MoveLoops custom clips ($449 for 10, its own page).
+- **Check:** a **second qualified coach** (the CSCS reviewer or co-signer from [09](09-founder-answers.md#1-credibility-real-but-say-exactly-whats-true)) reviews every filmed clip before it ships, and it goes through the same review screen as library clips (row 4).
 
 ## One-time costs before launch
 
@@ -114,8 +121,11 @@ The full table is in [08a-exercise-coverage.md](08a-exercise-coverage.md). It is
 |---|---|---|
 | Apple Developer Program | $99/yr | [Apple](https://developer.apple.com/programs/) |
 | MoveKit Complete pack | $399 | [MoveKit pricing](https://movekit.com/pricing) |
-| Gap drills | $0 (diagrams and swaps) to about $449 (10 custom clips) | [MoveLoops](https://moveloops.com/) |
-| Lawyer review (privacy, terms, minors) | **ASSUMPTION:** unknown; get 2 quotes | — |
+| Gap drills | $0 cash: diagrams, swaps and founder-filmed clips. Fallback about $449 (10 custom clips) | [MoveLoops](https://moveloops.com/) |
+| Liability insurance | $159–$250/yr for a trainer policy (Insurance Canopy, Insure Fitness Group, K&K). **ASSUMPTION:** a subscription app may need a different policy; get a broker's written answer | [09](09-founder-answers.md#insurance) |
+| CSCS exam **or** a certified co-signer | $340 (NSCA member) / $475 (non-member), or **ASSUMPTION:** a co-signer's fee, unknown | [NSCA handbook](https://www.nsca.com/globalassets/certification/certification-pdfs/nsca-certification-handbook.pdf) |
+| Google Play (only if Android is added later) | $25 one-time | [Play Console Help](https://support.google.com/googleplay/android-developer/answer/6112435?hl=en) |
+| Lawyer review (privacy, terms, parent acceptance, minors) | **ASSUMPTION:** unknown; get 2 quotes. Needed **before Gate 1**, which gives away a free plan | [09](09-founder-answers.md#2-liability-insurance-and-terms-come-before-any-family-gets-a-plan) |
 | Gate 1 creator test | $1,500, plus ≤$1,000 if retested | [07](07-app-concept.md) |
 | Backend hosting | **ASSUMPTION:** a free tier at pilot scale; check the provider's current limits | — |
 
@@ -126,14 +136,15 @@ The full table is in [08a-exercise-coverage.md](08a-exercise-coverage.md). It is
 | Weeks | What | Output that the next step needs |
 |---|---|---|
 | 1–3 | Gate 1: landing page + paid creator test | Go/kill on demand |
-| 4–12 | Gate 2: concierge pilot | The hand-written plans that become the **first templates**, plus retention signal |
+| 0 (before Gate 1) | Insurance bound, lawyer-drafted terms and parent acceptance | Cover for the free plan and the pre-orders |
+| 4–12 | Gate 2: concierge pilot, **capped at 15 athletes** (≈5 h/week at 20 min each; see [09](09-founder-answers.md#3-time-10-hours-a-week-sets-the-size-of-every-step)) | The hand-written plans that become the **first templates**, plus retention signal |
 | 4–12 (in parallel, no app code) | AI drafts the template JSON, validator rules, cues and diagram specs from the concierge plans | Signed templates, a validator test suite |
 | 13–20 | Claude Code builds the MVP (row 1) | A TestFlight build |
 | 19–22 | TestFlight with 3–5 pilot families | Launch fixes |
 
 **Why 6–10 build weeks instead of the earlier 10–14:**
-- There is no filming.
+- There is no studio filming; the founder films about 10–17 short drill clips himself (about 2 half-days, **ASSUMPTION**).
 - The templates exist before coding starts.
 - Claude Code writes most of the code.
 
-**The real bottleneck is the founder's review time.** Every row in the check table needs the founder. If review slips, the timeline slips; don't skip the checks to save time.
+**The real bottleneck is the founder's review time.** Every row in the check table needs the founder, who has about **10 hours a week** ([09](09-founder-answers.md#3-time-10-hours-a-week-sets-the-size-of-every-step)). If review slips, the timeline slips; don't skip the checks to save time. Starting Gate 1 in January 2027 puts TestFlight around June and launch around July 2027, the tail of the football off-season. The first full off-season sold through the app is 2027–28.
