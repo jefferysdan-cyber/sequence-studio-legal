@@ -1,6 +1,6 @@
 # Phase 7 — App concept: HS off-season athlete plan (parent pays)
 
-_Written 2026-12-18 after the founder approved pick B in [06b-pick.md](06b-pick.md). Revised the same day for the founder's decisions: $9.99/$59.99 pricing, paid micro-influencers as the channel, no filming. Competitor prices come from [05b-competitors.md](05b-competitors.md)._
+_Written 2026-12-18 after the founder approved pick B in [06b-pick.md](06b-pick.md). Revised the same day for the founder's decisions: $9.99/$59.99 pricing, paid micro-influencers as the channel, no studio filming. Revised again for the founder's answers in [09](09-founder-answers.md): sport-first onboarding with three football position groups, a web parent view, founder-filmed gap drills, and a capped concierge pilot. Competitor prices come from [05b-competitors.md](05b-competitors.md)._
 
 ## Value prop
 
@@ -17,14 +17,14 @@ _Written 2026-12-18 after the founder approved pick B in [06b-pick.md](06b-pick.
 
 | Role | Who | What they want |
 |---|---|---|
-| **Athlete (user)** | 13–18, plays a school sport. MVP: football. Then baseball and wrestling, where 03b found the most parent posts | Get bigger, faster and stronger before the season; know exactly what to do today |
+| **Athlete (user)** | 13–18, plays a school sport. **Any athlete can sign up (sport is asked first); the MVP's sport-specific plans are football only**, in three position groups: Skill, Big Skill, Lineman. Other sports get a general athletic plan until their templates exist. Next sports: baseball and wrestling, where 03b found the most parent posts | Get bigger, faster and stronger before the season; know exactly what to do today |
 | **Parent (buyer)** | Has been "throwing money here and there," worries about safety, can't judge programming | Confidence the plan is right and safe, and proof their kid is doing it |
 | **Creators (channel)** | Paid micro-influencers (10K–100K followers) who post HS football training and speed content | A product their audience thanks them for, and a fee. The founder is the named coach behind the plans |
 
 ## Core loop
 
 ```
-Set sport + position + season start date
+Set sport → position (football: Skill / Big Skill / Lineman) → season start date
         ↓
 App builds a phased plan counted back from that date
 (foundation → strength → power/speed → pre-season sharpen)
@@ -47,9 +47,9 @@ Season ends → new off-season block for next year (or next sport)
 
 | # | Feature | What it does | Why it's in the MVP |
 |---|---|---|---|
-| 1 | **Season-date plan builder** | Inputs: sport, position group, season start date, days per week (2–5), equipment (full gym / dumbbells / bodyweight), training age. Output: a phased block counted back from the date, built from **coach-written templates** (rules engine, **not** AI-generated workouts) | The core job: "what should my kid do, and is it safe?" Coach-authored templates are the trust wedge against Volt's AI plan |
-| 2 | **Today + workout player** | Today's session; each exercise has a looping 3D demo animation from a licensed library (no filming; see [08](08-ai-build-plan.md)), 2–3 coaching cues, a rest timer and 1-tap set logging. Smart swap if equipment is busy | The habit. 03b A4 complaints: rigid apps, can't pivot home vs gym |
-| 3 | **Parent view** | Separate parent login (or link). Weekly recap: sessions done/planned, Test Day results, upcoming phase, and a plain-language note on how each phase follows published youth training guidelines (NSCA 2009). Read-only. No safety or injury claims | **The paid differentiator.** Volt has no parent layer. Addresses B1 ("is it safe?") and B2 ("no direction") |
+| 1 | **Season-date plan builder** | Inputs: sport (asked first), position → position group (football: Skill, Big Skill, Lineman; other sports: general athletic plan), season start date, days per week (2–5), equipment (full gym / dumbbells / bodyweight), training age. Output: a phased block counted back from the date, built from **coach-written sessions** that a rules engine assembles into 48 plan variants (**not** AI-generated workouts; see [09](09-founder-answers.md#6-scope-sport-first-football-focus-three-position-groups)) | The core job: "what should my kid do, and is it safe?" Coach-authored templates are the trust wedge against Volt's AI plan |
+| 2 | **Today + workout player** | Today's session; each exercise has a looping 3D demo animation from a licensed library, or a short "Coach drill" clip the founder filmed for football drills the libraries miss (see [08](08-ai-build-plan.md)), 2–3 coaching cues, a rest timer and 1-tap set logging. Smart swap if equipment is busy | The habit. 03b A4 complaints: rigid apps, can't pivot home vs gym |
+| 3 | **Parent view** | A **web page** reached by a private link, so it works on any phone, Android included ([09](09-founder-answers.md#5-ios-and-android-how-hard-is-it)); no app install needed. Weekly recap: sessions done/planned, Test Day results, upcoming phase, and a plain-language note on how each phase follows published youth training guidelines (NSCA 2009). Read-only. No safety or injury claims | **The paid differentiator.** Volt has no parent layer. Addresses B1 ("is it safe?") and B2 ("no direction") |
 | 4 | **Readiness check + in-season mode** | A 10-second check-in (sleep, soreness, practice today?) that swaps a hard day for a lighter one. On the season date, it auto-switches to 2×/week maintenance | Retention through the season start: the #1 churn risk in 06b. Tells the parent it's "smart," not static |
 | 5 | **Test Day + progress cards** | Every 4 weeks: simple field tests (broad jump, 10-yd sprint, push-ups, plank). **No 1RM or max-out tests:** the NSCA says unsupervised 1RM testing should not be done by children or adolescents "under any circumstances" ([NSCA 2009](https://www.nsca.com/globalassets/about/position-statements/position_stand_youth_resistance_training---2009.pdf)), and an app can't supervise. Before/after charts; shareable card | Proof of outcome for both users. Sharing between teammates is the organic growth loop |
 
@@ -57,8 +57,10 @@ Season ends → new off-season block for next year (or next sport)
 
 - **Coach form-check add-on:** the athlete uploads a lift video and a real coach replies within 48 h. This is the "human" tier between the app and D1; it is a service, so pilot it during the concierge test first.
 - **Team/coach accounts:** a coach assigns the plan to their team. B2B; the Volt/TeamBuildr space.
-- Other sports beyond the first three, girls'-sport-specific variants, multi-sport athletes juggling two seasons.
-- Apple Watch, HealthKit export, Android.
+- Girls'-sport-specific variants, multi-sport athletes juggling two seasons.
+- Apple Watch, HealthKit export.
+- **An Android athlete app.** The parent side is already on the web. Decide with Gate 1 data: if more than 20% of pre-orders come from families whose athlete uses Android (**ASSUMPTION** threshold), pick a cross-platform framework before the build ([09](09-founder-answers.md#5-ios-and-android-how-hard-is-it)).
+- Sport-specific plans for sports beyond football (the general athletic plan covers them until then).
 - AI chat ("can I swap this?"). Only once the templates are proven, and with guardrails.
 - Nutrition guidance. Keep it out for minors at MVP: liability, and it creeps toward health claims.
 - Leaderboards across users (privacy review needed for minors).
@@ -156,14 +158,15 @@ _Founder decision, 2026-12-18: the channel is **paid micro-influencer marketing*
 - Published app benchmarks don't make this look easy. Paid-social iOS cost per install for health and fitness tracking apps is **$2–$6** ([IdeaEquity citing Admiral Media](https://ideaequity.ai/blog/cost-per-install-benchmarks-2026), 2026-08-27).
   - At $4 per install, break-even needs **≥9.4% of installs to become paying parents** ($4 ÷ $42.48).
   - That bar is high. **ASSUMPTION:** consumer apps often convert low single-digit percentages of installs to paid; verify with your own pilot data.
+- **The founder's 175K-follower lead** is mid-tier, not micro: Kolect's median Instagram mid-tier post is $650, so it needs ≈16 paying parents to break even. Use it as one of the Gate 1 creators, ideally on a fee-plus-per-pre-order deal ([09](09-founder-answers.md#4-creators-the-175k-lead)).
 - **Plainly:** at $9.99/$59.99, paid acquisition only works if creators send *warm* traffic (athletes who ask a parent the same day) or if payers stay well past one off-season. Gate 1 below tests the first; the concierge pilot tests the second.
 
 ## Paywall: where and when
 
-1. **Onboarding, free path:** role → sport → position → **season start date** → days/week → equipment.
+1. **Onboarding, free path:** role → **sport** → position (football maps it to Skill, Big Skill or Lineman) → **season start date** → days/week → equipment.
 2. **The plan timeline preview appears.** The athlete sees the whole phased block counted back from the date, but only the Foundations workouts are unlocked.
 3. **Day 1 runs free:** the athlete completes the first Foundations session (the aha moment: "this feels like a real coach").
-4. **After the first session, a soft paywall appears:** "Unlock your [Football / Lineman] plan for [Aug 4]: 63 days." Buttons: **Ask a parent** (Ask to Buy / share link) or **Maybe later**.
+4. **After the first session, a soft paywall appears:** "Unlock your [Football / Lineman] plan for [Aug 4]: 63 days." Buttons: **Ask a parent** (Ask to Buy, or a share link to the web checkout, which works for Android parents too; US storefront only, per Apple Guideline 3.1.1(a), see [09](09-founder-answers.md#5-ios-and-android-how-hard-is-it)) or **Maybe later**.
 5. **Parent landing:** the parent sees the plan preview, how it follows youth training guidelines, and the price, and starts the 7-day trial.
 6. **Ongoing, in context:**
    - tapping a locked sport-specific day shows the paywall;
@@ -174,16 +177,16 @@ _Founder decision, 2026-12-18: the channel is **paid micro-influencer marketing*
 ## Key iOS screens
 
 1. **Welcome / role:** "I'm the athlete" or "I'm the parent."
-2. **Sport & season date:** sport, position group, date picker for the first practice.
+2. **Sport, position & season date:** sport first (all sports listed), then position (football: mapped to Skill, Big Skill or Lineman), then a date picker for the first practice.
 3. **Setup:** days per week, equipment, training experience, age (13+ gate).
 4. **Plan timeline:** phases as blocks on a horizontal timeline, with the countdown on top.
 5. **Paywall / Ask a parent:** the plan preview, the parent value, prices, and the Ask to Buy button.
 6. **Today:** the countdown, today's session card, the readiness check, the weekly streak dots.
-7. **Workout player:** one exercise per screen; looping 3D animation (or a cone diagram for field drills), cues, set logger, rest timer, swap.
+7. **Workout player:** one exercise per screen; looping 3D animation, a founder-filmed "Coach drill" clip, or a cone diagram for field drills; cues, set logger, rest timer, swap.
 8. **Session complete:** volume summary, PR badges, "x days to [season]."
 9. **Test Day:** guided tests with how-to animation or diagram and entry fields.
 10. **Progress:** test charts, session history, shareable progress card.
-11. **Parent home:** this week's sessions, the latest test results, the current phase plus "how this follows youth guidelines," upcoming dates.
+11. **Parent home (web):** this week's sessions, the latest test results, the current phase plus "how this follows youth guidelines," upcoming dates.
 12. **Settings / privacy:** linked parent, data export and delete, notification controls.
 
 ## Retention hooks
@@ -205,6 +208,9 @@ _Founder decision, 2026-12-18: the channel is **paid micro-influencer marketing*
 - **Data:** no ad SDKs, no selling or sharing data; minimal profile (first name, age, sport). Teen data is visible only to the linked parent. **ASSUMPTION:** a legal review of state teen-privacy and health-data rules before launch.
 - **Influencer posts are ads.** The FTC's Endorsement Guides require paid creators to disclose the connection "clearly and conspicuously" ([16 CFR 255.5](https://www.ecfr.gov/current/title-16/section-255.5), current as of 2026-10-01). The disclosure goes in the video itself, not just the caption ([FTC, Disclosures 101](https://www.govinfo.gov/content/pkg/GOVPUB-FT-PURL-gpo138649/pdf/GOVPUB-FT-PURL-gpo138649.pdf)). Put it in every creator contract.
 - **Creators may not make claims the app can't:** no "injury-proof," no "safe for growth plates," no guaranteed results. Every creator brief carries the claims list; review each video before it posts.
+- **Insurance and terms before Gate 1.** The free 2-week plan is training material, so liability cover and lawyer-drafted terms plus a parent acceptance go in place before the landing page goes live. Trainer policies cost $159–$250/yr, but **no policy page we read says it covers a subscription app** (**ASSUMPTION**: may need a different policy) ([09](09-founder-answers.md#2-liability-insurance-and-terms-come-before-any-family-gets-a-plan)).
+- **A parent's waiver may not bind the child.** Surveys disagree on the counts, but many states refuse or haven't settled whether a parent can sign away a minor's injury claim. Collect it anyway; rely on insurance and conservative programming ([09](09-founder-answers.md#parent-waiver-collect-it-but-dont-rely-on-it)).
+- **The founder's bio states only what's true and checkable** (former D1 FBS coach at Temple: title, years). Never "certified" until he is; no Temple logos or anything implying endorsement (**ASSUMPTION**, legal).
 - **Teen data from ads.** Many viewers will be 13–17. Ask for the *parent's* email on the landing page where possible. **ASSUMPTION:** collecting teen emails and running ads to teens may trigger state minor-privacy rules; include it in the legal review.
 
 ## Build notes for a solo builder (Claude Code)
@@ -215,17 +221,17 @@ The full plan, with a named check for every AI step, is in [08-ai-build-plan.md]
   - SwiftUI.
   - StoreKit 2 (auto-renewing monthly and annual subscriptions).
   - WidgetKit.
-  - A simple backend for the parent link and recap (Supabase or CloudKit sharing).
+  - A simple backend plus a **web parent page** for the recap and the web checkout (Supabase or similar; CloudKit sharing would exclude Android parents).
   - Push notifications.
-- **Plan engine:** JSON templates (phase × days/week × equipment × sport/position) plus rules for progression and the readiness swap.
-  - AI drafts the templates; the founder signs off each one.
+- **Plan engine:** signed JSON sessions per position group and phase, plus rules for progression, equipment swaps and the readiness swap. The engine assembles the 48 variants (3 football groups + 1 general track × 3 equipment levels × 4 day options).
+  - AI drafts the sessions; the founder signs off each one, so he reviews dozens of sessions, not ~240 separate plans.
   - An automated validator enforces youth-training rules from the NSCA position statement.
   - **No LLM at runtime.**
-- **Exercise demos: no filming, and no AI-generated exercise video.**
+- **Exercise demos: no studio filming, and no AI-generated exercise video.**
   - Prototype with the free CrossFitOS library (CC BY-SA 4.0, credit required).
   - Before launch, buy a one-time licensed pack: MoveKit Complete is $399 for 697 exercises, with no attribution.
   - The two libraries together cover **61 of 78** moves on a draft football list.
-  - The 17 gaps are mostly speed and agility drills. They get coded cone-and-arrow diagrams, or commissioned clips. Details are in 08.
+  - The 17 gaps are mostly speed and agility drills. They get coded cone-and-arrow diagrams, swaps, or short clips **the founder films himself** (adults only, reviewed by a second qualified coach). Details are in 08.
 - **Realistic MVP:** 6–10 weeks for one sport (football) with 3 equipment levels. **ASSUMPTION:** a judgment, not an estimate from code. 08 explains the change from the earlier 10–14 weeks.
 
 ## Validation before building (from the 06b gates, made concrete)
@@ -233,5 +239,5 @@ The full plan, with a named check for every AI step, is in [08-ai-build-plan.md]
 | Step | What exactly | "Go" result |
 |---|---|---|
 | **1. Paid creator test + pre-sale** (weeks 1–3) | **Landing page:** the value prop, a sample football timeline, "Get the free 2-week Foundations plan" (parent email), a "Send this to my parent" button for teens, and a **"Founding family" pre-order: $59.99 for the first year** (web checkout, fully refundable if the app doesn't ship).<br>**Traffic:** **$1,500** (**ASSUMPTION**: about six micro-creators at ~$250 a post, per the medians above) for one disclosed TikTok or Reel each, from HS football training or speed creators with mostly US audiences. Ask each for an audience-age screenshot before paying.<br>**Tracking:** each creator gets their own link or code, so cost per email and per pre-order are known **per creator** | **Go: ≥30 paid pre-orders (≤$50 each, about the $50.99 a year-1 annual payer nets) and ≥150 parent emails (≤$10 each).**<br>**Retest once (≤$1,000 more, new creators or hook):** 15–29 pre-orders.<br>**Kill B, run the same test on A:** <15 pre-orders or <50 emails.<br>Drop any single creator whose post costs >$20 per email |
-| **2. Concierge** (weeks 4–12) | Run the pre-order families on Google Sheets or TrainHeroic plus a hand-written Sunday parent email; you review one form video per athlete per week | ≥60% of sessions logged; ≥40% of parents "very disappointed" without it (Sean Ellis); ≥5 referrals; ≤20 min per athlete per week; **≥50% say they'd keep paying after the season starts** (**ASSUMPTION** threshold: tests the 4-month lifetime assumption above) |
+| **2. Concierge** (weeks 4–12) | Run the pre-order families on Google Sheets or TrainHeroic plus a hand-written Sunday parent email; you review one form video per athlete per week. **Cap it at 15 athletes:** at 20 min each, 30 would take all ~10 h/week the founder has ([09](09-founder-answers.md#3-time-10-hours-a-week-sets-the-size-of-every-step)). Families past 15 get the written plan and Sunday email without video review, or a refund | ≥60% of sessions logged; ≥40% of parents "very disappointed" without it (Sean Ellis); ≥5 referrals; ≤20 min per athlete per week; **≥50% say they'd keep paying after the season starts** (**ASSUMPTION** threshold: tests the 4-month lifetime assumption above) |
 | **3. Build the MVP** | Only after Gate 2 passes | After launch: trial → paid ≥15%; month-2 renewal ≥60%; ≥40% stay paid through the season start |
