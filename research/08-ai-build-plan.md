@@ -14,7 +14,7 @@ _Written 2026-12-18 for the founder's request: "use AI as much as we can in the 
 | # | AI job | Tool | Named check (pass rule) | Owner |
 |---|---|---|---|---|
 | 1 | **Write the iOS app** (SwiftUI, StoreKit 2, WidgetKit, the parent-link backend) | Claude Code on the founder's Mac | **Build:** `xcodebuild` succeeds with no errors.<br>**Unit tests (XCTest)** for the plan engine: the countdown from the season date, phase lengths, the in-season switch on the season date, the readiness swap and the validator (row 2). All pass on every change.<br>**Purchases:** tested in Xcode's StoreKit testing for buy, renew, cancel, refund and Ask to Buy.<br>**Screens:** simulator screenshots of every screen, reviewed by the founder.<br>**Review:** `/code-review` before each merge.<br>**TestFlight** with 3–5 pilot families before launch | Founder, with Claude Code |
-| 2 | **Draft the program building blocks** (JSON): sessions and progression rules per position group (Skill, Big Skill, Lineman, general athlete) and phase, starting from the plans the founder wrote by hand in the concierge pilot. The engine assembles them into the **48 plan variants** (4 groups/tracks × 3 equipment levels × 4 day options; see [09](09-founder-answers.md#6-scope-sport-first-football-focus-three-position-groups)) | Claude Code | **Schema:** every block validates against a JSON schema.<br>**Youth-rules validator:** the rules below run as unit tests over **every one of the 48 variants across a range of season dates**, and the build fails on any violation.<br>**Sign-off:** each session and rule has `approved_by` and `approved_on` fields, and only signed blocks ship.<br>**Changes** are reviewed as git diffs | Founder signs each block (plus the CSCS co-signer, if used) |
+| 2 | **Draft the program building blocks** (JSON): sessions and progression rules per position group (Skill, Big Skill, Lineman, general athlete) and phase, starting from the plans the founder wrote by hand in the concierge pilot. The engine assembles them into the **48 plan variants** (4 groups/tracks × 3 equipment levels × 4 day options; see [09](09-founder-answers.md#6-scope-sport-first-football-focus-three-position-groups)) | Claude Code | **Schema:** every block validates against a JSON schema.<br>**Youth-rules validator:** the rules below run as unit tests over **every one of the 48 variants across a range of season dates**, and the build fails on any violation.<br>**Sign-off:** each session and rule has `approved_by` and `approved_on` fields, and only signed blocks ship.<br>**Changes** are reviewed as git diffs | Founder signs each block; the certified reviewer co-signs (`reviewed_by`) |
 | 3 | **Draft coaching cues** (2–3 per exercise) and the plain-language phase notes for parents | Claude | **Claims lint** in CI. It fails on banned phrases: "prevent injury," "injury-proof," "safe for growth plates," "rehab," "treat," "diagnose," "guaranteed."<br>**Review:** the founder reads each cue while watching its clip and marks it approved | Founder |
 | 4 | **Match our exercise list to library clips** | Claude Code | **Review screen:** a debug-only screen plays every mapped clip next to its name, and the founder ticks each one.<br>**Build rule:** the build fails if any exercise in a published template has no approved clip or diagram | Founder |
 | 5 | **Draw drill diagrams** for the field drills no library covers (cones, arrows, distances) | Claude Code writes the SwiftUI drawing code from a small JSON per drill. This is deterministic code, **not** generated video | **Snapshot tests** on each diagram.<br>**Founder approval:** each one matches how the founder coaches the drill (distances, cone layout, direction) | Founder |
@@ -53,11 +53,29 @@ The NSCA says "all training sessions should be supervised by a qualified adult."
 
 What the app does about it (mitigations, not a fix):
 1. **Bodyweight and dumbbell by default** for anyone in their first year of training.
-2. Barbell lifts carry an in-app prompt to train with a qualified adult present.
+2. Barbell lifts only when the athlete says an adult will be present; otherwise the engine swaps them out (S3 below).
 3. The coach form-check add-on is on the later list ([07](07-app-concept.md)).
 4. **No marketing line may say the app replaces a coach.**
 
 The parent should be told this plainly in onboarding.
+
+## Safety protocol (S1–S9), enforced in the app
+
+_Added 2026-12-18 at the founder's request. The validator (V1–V10) checks the **plans**; this protocol checks **the athlete's situation before and during training**. Each rule is code with a test, not just a screen of text._
+
+**What it is and isn't.** It lowers risk and documents that the business took reasonable care. It does **not** pay for a lawyer if a family sues; only insurance does that ([09](09-founder-answers.md#2-liability-insurance-terms-and-a-safety-protocol)). In app copy, call it "**training guardrails**" or "how we keep training conservative," never "safe" or "safety-certified" (the claims lint, row 3).
+
+| # | Rule | Source or basis | Check |
+|---|---|---|---|
+| S1 | **Parent clearance before the first session.** The parent confirms two yes/no items: the athlete has a **current sports physical** and **no doctor's restriction** on training. Anything other than "yes, yes" → no workouts unlock; the app says to get cleared first. Store only the two answers and the date, no medical details | Most state high school athletic associations require an annual preparticipation physical ([AAFP, 2021](https://www.aafp.org/afp/2021/0501/p539)); for example Pennsylvania's PIAA ([PA Dept. of Education](https://www.pa.gov/agencies/education/resources/policies-acts-and-laws/basic-education-circulars-becs/purdons-statutes/health-record-and-questionnaire-sports-pre-participation-and-recertification-forms)). So most families already have one. **Not the PAR-Q+:** its owners forbid putting it in electronic forms without written consent ([eparmedx.com](https://eparmedx.com/print-versions-of-par-q)) | Unit test: no session unlocks without both "yes" answers from the linked parent account. Re-asked every 12 months |
+| S2 | **Stop signs before every session and on the rest timer:** stop and tell a parent for chest pain, dizziness or fainting, trouble breathing, or pain in a joint or bone (not normal muscle soreness). See a doctor before training again. **The app never says what the problem might be** | The red flags mirror the PAR-Q+ screening questions on chest pain and dizziness or loss of consciousness ([PMC table](https://pmc.ncbi.nlm.nih.gov/articles/PMC12582918)); the wording is ours, not the PAR-Q+'s | Snapshot test: the stop-signs card shows on every session start; claims lint passes |
+| S3 | **Barbell lifts need an adult present.** Setup asks: "Will an adult (parent or coach) be there when you lift?" If no, the engine swaps barbell lifts for dumbbell or bodyweight versions | NSCA 2009 recommends qualified adult supervision for youth resistance training; the app can't supervise ([08, supervision gap](#the-honest-gap-supervision)). The swap rule is a **founder decision** | Unit test: with "no adult," no generated session contains a barbell lift, for all 48 variants |
+| S4 | **Technique before load.** A new lift shows its demo and cues before the first set; light technique sets for 2 weeks (V5) | NSCA 2009 (V5) | Existing validator test |
+| S5 | **No max testing, no sets to failure** | V6 and V7 | Existing validator test |
+| S6 | **Heat and hydration.** Outdoor sprint and conditioning days show a heat and water reminder | **ASSUMPTION:** pick a published heat guideline (for example a state association's heat policy) and cite it before shipping; no threshold is set yet | Snapshot test on outdoor sessions |
+| S7 | **Readiness check** swaps a hard day for a lighter one (feature 4) | Existing | Existing unit test |
+| S8 | **"I got hurt" button** on every session. It ends the session, **pauses the plan**, notifies the linked parent, and shows "see a doctor before training again." Only the parent can resume. No rehab or "work around it" advice | General wellness only (06b); no diagnosis or treatment | Unit test: after a report, no session unlocks until the parent resumes. **ASSUMPTION (privacy):** an injury flag is health-adjacent data; store only the flag and the date, and include it in the lawyer review |
+| S9 | **Who wrote and reviewed it.** Each plan shows the coach who wrote it and the certified reviewer, by name and credential, stated exactly | FTC truthful-advertising rules; [09](09-founder-answers.md#1-credibility-real-but-say-exactly-whats-true) | Every signed session has `approved_by` (founder) and `reviewed_by` (certified reviewer) |
 
 ## Exercise demos: licensed library, founder films the gaps
 
@@ -113,7 +131,7 @@ The full table is in [08a-exercise-coverage.md](08a-exercise-coverage.md). It is
    - AI may trim, stabilize, color-match and remove backgrounds. It **never changes the movement**.
    - Labeled "Coach drill" in the app. Real video next to 3D animation looks different; accept it.
    - Fallback: MoveLoops custom clips ($449 for 10, its own page).
-- **Check:** a **second qualified coach** (the CSCS reviewer or co-signer from [09](09-founder-answers.md#1-credibility-real-but-say-exactly-whats-true)) reviews every filmed clip before it ships, and it goes through the same review screen as library clips (row 4).
+- **Check:** a **second qualified reviewer**, the certified reviewer (the founder's fiancée, a certified personal trainer; [09](09-founder-answers.md#1-credibility-real-but-say-exactly-whats-true)), reviews every filmed clip before it ships, and it goes through the same review screen as library clips (row 4).
 
 ## One-time costs before launch
 
@@ -122,10 +140,10 @@ The full table is in [08a-exercise-coverage.md](08a-exercise-coverage.md). It is
 | Apple Developer Program | $99/yr | [Apple](https://developer.apple.com/programs/) |
 | MoveKit Complete pack | $399 | [MoveKit pricing](https://movekit.com/pricing) |
 | Gap drills | $0 cash: diagrams, swaps and founder-filmed clips. Fallback about $449 (10 custom clips) | [MoveLoops](https://moveloops.com/) |
-| Liability insurance | $159–$250/yr for a trainer policy (Insurance Canopy, Insure Fitness Group, K&K). **ASSUMPTION:** a subscription app may need a different policy; get a broker's written answer | [09](09-founder-answers.md#insurance) |
-| CSCS exam **or** a certified co-signer | $340 (NSCA member) / $475 (non-member), or **ASSUMPTION:** a co-signer's fee, unknown | [NSCA handbook](https://www.nsca.com/globalassets/certification/certification-pdfs/nsca-certification-handbook.pdf) |
+| Liability insurance (not legally required; recommended before the concierge pilot) | $159–$250/yr for a trainer policy (Insurance Canopy, Insure Fitness Group, K&K). **ASSUMPTION:** a subscription app may need a different policy; get a broker's written answer | [09](09-founder-answers.md#insurance) |
+| Certified reviewer | $0 cash: the founder's fiancée, a certified personal trainer (the founder decided not to take the CSCS) | [09](09-founder-answers.md#1-credibility-real-but-say-exactly-whats-true) |
 | Google Play (only if Android is added later) | $25 one-time | [Play Console Help](https://support.google.com/googleplay/android-developer/answer/6112435?hl=en) |
-| Lawyer review (privacy, terms, parent acceptance, minors) | **ASSUMPTION:** unknown; get 2 quotes. Needed **before Gate 1**, which gives away a free plan | [09](09-founder-answers.md#2-liability-insurance-and-terms-come-before-any-family-gets-a-plan) |
+| Lawyer review (privacy, terms, parent acceptance, minors) | **ASSUMPTION:** unknown; get 2 quotes. Needed **before Gate 1**, which gives away a free plan | [09](09-founder-answers.md#2-liability-insurance-terms-and-a-safety-protocol) |
 | Gate 1 creator test | $1,500, plus ≤$1,000 if retested | [07](07-app-concept.md) |
 | Backend hosting | **ASSUMPTION:** a free tier at pilot scale; check the provider's current limits | — |
 
@@ -136,7 +154,7 @@ The full table is in [08a-exercise-coverage.md](08a-exercise-coverage.md). It is
 | Weeks | What | Output that the next step needs |
 |---|---|---|
 | 1–3 | Gate 1: landing page + paid creator test | Go/kill on demand |
-| 0 (before Gate 1) | Insurance bound, lawyer-drafted terms and parent acceptance | Cover for the free plan and the pre-orders |
+| 0 (before Gate 1) | Privacy policy and pre-order refund terms (required); lawyer-drafted terms and parent acceptance (recommended). Insurance recommended before the concierge; without it, Gate 1's lead magnet has no workouts | Legal basics for taking emails and money |
 | 4–12 | Gate 2: concierge pilot, **capped at 15 athletes** (≈5 h/week at 20 min each; see [09](09-founder-answers.md#3-time-10-hours-a-week-sets-the-size-of-every-step)) | The hand-written plans that become the **first templates**, plus retention signal |
 | 4–12 (in parallel, no app code) | AI drafts the template JSON, validator rules, cues and diagram specs from the concierge plans | Signed templates, a validator test suite |
 | 13–20 | Claude Code builds the MVP (row 1) | A TestFlight build |

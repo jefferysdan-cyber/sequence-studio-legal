@@ -42,16 +42,33 @@ _Written 2026-12-18. The founder answered seven follow-up questions. This file r
   - **The NSCA's youth guidance** asks for "qualified" supervision. A certified reviewer makes the "follows NSCA guidelines" note on the parent view more credible.
 - **ASSUMPTION (legal):** this is from secondary surveys plus the D.C. and Florida pages, not a 50-state legal review; include it in the lawyer review.
 
-**Recommendation (optional but worth it; pick one before Gate 2):**
-- Take the CSCS (about $340–$475 plus study time), **or**
-- pay a CSCS-certified coach to review and co-sign the templates (cost **ASSUMPTION**: get a quote). That person is also the "second qualified coach" who reviews the founder's filmed drills (section 6).
+**Decided 2026-12-18: the founder won't get certified. His fiancée, a certified personal trainer, is the reviewer.**
+- She reviews and co-signs the sessions and the filmed drill clips (`reviewed_by` in [08](08-ai-build-plan.md#safety-protocol-s1s9-enforced-in-the-app), S9).
+- **Check her credential first:** which certification, whether it's NCCA-accredited (a fact-checked guide names ACE, NASM, ACSM and NSCA as NCCA-accredited certifiers, [PersonalTrainerEDU](https://www.personaltraineredu.org/district-of-columbia/); confirm hers in the NCCA directory), and that it's current.
+- **Honest limit:** a personal-trainer certification is a general-population credential. The athlete-specific one is the CSCS, which Volt advertises. A parent who compares the two will notice. Describe her credential exactly ("reviewed by a certified personal trainer"), never as "certified strength coach."
+- **ASSUMPTION (legal):** put her role in a short written agreement with the LLC. Her own trainer insurance likely doesn't cover the app (K&K excludes material the public can access; section 2).
 
 **Claims rules for the founder's bio:**
 - Say exactly what's true and checkable: title, school, years. Never "certified" until he is.
 - FTC rules on truthful advertising apply to the founder's own claims too, not just creators'.
 - **ASSUMPTION (legal):** naming Temple factually in a bio is ordinary. Using Temple logos, colors or anything that suggests Temple endorses the app needs the university's permission. Keep it to text.
 
-## 2. Liability: insurance and terms come before any family gets a plan
+## 2. Liability: insurance, terms and a safety protocol
+
+**Founder's position (2026-12-18):** "not sure if I actually need to get insurance … since this is just a tool helping them and they are working out on their own." He asked for a safety protocol instead.
+
+**Is insurance legally required? No.** No law we found requires liability insurance for a fitness app or a trainer. It's a business decision, and the founder's to make.
+
+**The honest case for it anyway:**
+- "They work out on their own" cuts the other way. With no coach in the room, **the app's instructions are the only guidance**, and that's what a claim would be about. A law firm's consumer guide lists the questions: did the app give "misleading or incomplete guidance," "fail to warn about risks," or have "bugs or design flaws that led to harmful prompts"? ([KMA Law](https://www.kma-law.com/blog/2025/08/can-you-sue-over-a-harmful-fitness-app), 2025-08-01).
+- The users are **minors**, and a parent's waiver may not bind a minor's claim (below).
+- We **did not find** a documented lawsuit against a workout-app maker in this search. That's not evidence it doesn't happen. **ASSUMPTION:** defending even a weak claim costs far more than a $159–$250/yr policy.
+- The safety protocol ([08, S1–S9](08-ai-build-plan.md#safety-protocol-s1s9-enforced-in-the-app)) lowers the chance of an injury and shows reasonable care. It **doesn't pay for a defense**; only insurance does.
+
+**Recommendation:**
+- **Buy cover before the concierge pilot**, the first time paying teens train on the founder's plans. Ask the broker whether the fiancée's certification lowers the premium.
+- **If there's no insurance yet at Gate 1:** the lead magnet must **not** contain workouts. Replace "free 2-week plan" with a sample plan **timeline** (phases and dates, no exercises) or a parent checklist ("how to judge an off-season program"). That keeps Gate 1 free of training material.
+- **Not optional either way:** a privacy policy (Apple requires one, Guideline 5.1.1(i)) and clear pre-order refund terms, because Gate 1 takes money.
 
 The LLC exists, but an LLC alone doesn't cover an injury claim. **ASSUMPTION (legal):** it protects personal assets only if the business really runs through it (separate bank account, contracts in the LLC's name).
 
@@ -85,13 +102,13 @@ Whether a parent can sign away a *child's* injury claim depends on the state, an
 
 **What actually protects the business (ASSUMPTION, confirm with a lawyer):**
 1. Insurance.
-2. Conservative programming the validator enforces (V1–V10 in [08](08-ai-build-plan.md#the-youth-training-validator-row-2), no max testing).
+2. Conservative programming the validator enforces (V1–V10 in [08](08-ai-build-plan.md#the-youth-training-validator-row-2), no max testing), plus the safety protocol (S1–S9 in [08](08-ai-build-plan.md#safety-protocol-s1s9-enforced-in-the-app)).
 3. Clear terms and an assumption-of-risk notice the parent accepts.
 4. No injury or safety claims.
 
 Still collect the parent's acceptance. It can bind the parent's own claims in some states, and it shows the parent was told the risks.
 
-**Action:** a lawyer drafts the terms of service, the parent acceptance and the privacy policy before Gate 1 goes live. The lawyer review was already in [08](08-ai-build-plan.md); it now moves **before** Gate 1, not just before launch.
+**Action:** a lawyer drafts the terms of service, the parent acceptance and the privacy policy. Recommended before Gate 1 because it takes money; at minimum, the privacy policy and refund terms must exist then.
 
 ## 3. Time: ~10 hours a week sets the size of every step
 
@@ -234,7 +251,7 @@ This replaces "commission about 10 clips" in [08](08-ai-build-plan.md#exercise-d
 **Rules:**
 - **Who's on camera:** the founder or another consenting adult, **never minors**. **ASSUMPTION (legal):** filming minors brings parental release and privacy issues.
 - **Setup:** one consistent setup (same spot, side and front angles, 5–10-second loops). No music, logos or Temple marks.
-- **Review:** a **second qualified coach** checks every clip before it ships (the CSCS reviewer from section 1). AI may trim, stabilize, color-match and remove backgrounds, but **never change the movement**.
+- **Review:** a **second qualified coach** checks every clip before it ships (the founder's fiancée, the certified reviewer from section 1). AI may trim, stabilize, color-match and remove backgrounds, but **never change the movement**.
 - **Labeling:** clips are labeled "Coach drill." Real video sits next to 3D animation, and the difference in style is visible. Accept it, and make it a feature.
 - **Time:** about 2 half-days to film and an evening to review. **ASSUMPTION**, but it competes for the same 10 h/week.
 
@@ -242,5 +259,6 @@ This replaces "commission about 10 clips" in [08](08-ai-build-plan.md#exercise-d
 
 1. ~~Price~~ **Decided 2026-12-18: $14.99/mo + $59.99/yr.** All docs updated.
 2. ~~If Gate 1 fails~~ **Decided 2026-12-18: revisit after the result.** No commitment to A now; it stays the documented option.
-3. **CSCS or co-signer** (section 1). Not legally required, but recommended.
+3. ~~CSCS or co-signer~~ **Decided 2026-12-18:** no certification for the founder; his fiancée (certified personal trainer) reviews and co-signs.
+5. **Insurance** (section 2): not legally required; the founder is unsure. Recommended before the concierge pilot. Without it, Gate 1 gives away no workouts.
 4. ~~Position mapping~~ **Decided 2026-12-18:** QB and DE → Big Skill; K/P → Skill.

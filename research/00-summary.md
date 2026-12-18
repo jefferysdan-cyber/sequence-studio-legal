@@ -8,7 +8,7 @@ _2026-12-18, revised the same day for the founder's decisions ($14.99/$59.99, pa
 - **How we got here:**
   - Round 1 picked midlife women's strength (α). The founder rejected it for lack of market feel.
   - Round 2 weighted founder fit at 25%, and this niche scored #1 (7.29).
-  - On market evidence alone, α still scores higher (7.25 vs 6.75). This niche wins on buyer knowledge and the credibility of a **former D1 FBS football coach (Temple)**. He is not certified; a CSCS or a certified co-signer is recommended.
+  - On market evidence alone, α still scores higher (7.25 vs 6.75). This niche wins on buyer knowledge and the credibility of a **former D1 FBS football coach (Temple)**. He is not certified (not legally required, and he's chosen not to); his fiancée, a certified personal trainer, reviews and co-signs the plans.
   - **Update:** with no team channel (the founder no longer coaches at a school), this niche now **ties** runner-up A (6.87–6.96 vs 7.04; [04b addendum](04b-scoring.md#addendum-2026-12-18-no-team-channel)). The founder chose this one.
 - **Why now:**
   - Parents already spend heavily on *human* performance coaching: D1 group training $179–$299/mo, Tread a parent-reported $7,500/yr, private trainers about $2,400/yr.
@@ -55,13 +55,13 @@ _2026-12-18, revised the same day for the founder's decisions ($14.99/$59.99, pa
 4. **Churn at season start.** In-season, the school team runs lifts.
 5. **Thin evidence:** 10 quotes, mostly from baseball parents; football parents are barely represented.
 6. **Minors and ads:** a 13+ gate, teen-privacy rules, no injury or safety claims, and FTC disclosure on every paid creator post.
-7. **Liability and time.** No insurance or terms yet, and a parent's waiver may not bind a minor's claim in many states. The founder has about 10 hours a week, so the concierge is capped at 15 athletes and his review time sets the pace ([09](09-founder-answers.md)).
+7. **Liability and time.** Insurance isn't legally required and the founder hasn't decided on it; a parent's waiver may not bind a minor's claim in many states. A safety protocol (parent clearance, stop signs, adult present for barbell lifts, an "I got hurt" pause) lowers the risk but doesn't pay for a defense. The founder has about 10 hours a week, so the concierge is capped at 15 athletes and his review time sets the pace ([09](09-founder-answers.md)).
 
 ## Next 3 steps
 
-0. **First:** liability insurance plus lawyer-drafted terms and a parent acceptance, before the free plan goes out.
+0. **First:** a privacy policy and pre-order refund terms (required). Insurance and lawyer-drafted terms are recommended; without insurance, Gate 1's lead magnet carries no workouts.
 1. **Paid creator test + pre-sale** (weeks 1–3).
-   - A landing page with a free 2-week Foundations plan for a parent's email, and a $59.99 "Founding family" pre-order (refundable).
+   - A landing page with a free lead magnet for a parent's email (the 2-week Foundations plan only if insured), and a $59.99 "Founding family" pre-order (refundable).
    - **$1,500** of disclosed posts from about six HS football or speed micro-creators, each with their own tracking link.
    - **Go:** ≥30 paid pre-orders (≤$50 each) and ≥150 emails.
    - **Retest once:** 15–29 pre-orders.
