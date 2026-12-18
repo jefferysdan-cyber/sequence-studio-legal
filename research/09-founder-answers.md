@@ -51,8 +51,8 @@ Published prices from the insurers' own pages:
 
 | Insurer | Price | Limits | Online or recorded content | Source |
 |---|---|---|---|---|
-| Insurance Canopy | **$159/yr** (or $15/mo) | $2M each occurrence, $3M aggregate | "covers personal trainers who teach live online classes or offer pre-recorded training sessions" | [insurancecanopy.com](https://insurancecanopy.com/personal-trainer-insurance), read 2026-12-18 |
-| Insure Fitness Group | **$189/yr** | $1M / $3M | Online programming covered; "No Specific Certification Required for Coverage" | [insurefitness.com](https://insurefitness.com/online-trainer-insurance), read 2026-12-18 |
+| Insurance Canopy | **$159/yr** (or $15/mo) | Up to $3M (the page's layout is ambiguous on per-occurrence vs aggregate; secondary sources read it both ways, so check the policy) | "covers personal trainers who teach live online classes or offer pre-recorded training sessions" | [insurancecanopy.com](https://insurancecanopy.com/personal-trainer-insurance), read 2026-12-18 |
+| Insure Fitness Group | **$189/yr** | $1M / $3M | Online programming covered; "No Specific Certification Required for Coverage" | [insurefitness.com](https://insurefitness.com/online-trainer-insurance), checked 2026-12-18 (search excerpt) |
 | K&K (fitness instructor program) | **$250/yr non-certified** vs $199 certified ($1M) | $1M–$5M | "Coverage does not extend to any training material that is accessible to the general public" | [K&K enrollment form, 12/2026–6/2027](https://www.kandkinsurance.com/getmedia/fd17698a-4b5c-4d3a-9440-56a4de8b61e0/1021-Fitness-Inst-12-2026-till-6-30-27.pdf) |
 
 **The honest problem:**
@@ -165,7 +165,7 @@ Plainly: the 2027 off-season is served by hand (the concierge). The app's first 
 | Subscription fee (US) | **10% service fee + 5% billing fee = 15%** with Google Play Billing, since 2026-06-30 | [Play Console Help: service fees](https://support.google.com/googleplay/android-developer/answer/112622?hl=en-EN) |
 | Parent approval | Family Link "Require approval for" covers paid apps, in-app purchases and prepaid subscriptions. Per a secondary source, requests "do not include … non-prepaid subscription purchases" | [KBY](https://www.kbytechnologies.com/family-tech/require-approval-for-google-play-purchases-and-downloads), checked 2026-12-17; not verified on Google's page |
 | Teen audience | Declare target age groups. Google: if an app "targets any users who are under the age of 21, you must consider if they would be considered children under their local laws." The 16–17 group "may be considered to include children in some locales." Under-13 targeting triggers the Families policy (we're 13+) | [Play Console Help: target audience](https://support.google.com/googleplay/android-developer/answer/9867159?hl=en) |
-| New personal accounts | Must run a closed test with **12 testers for 14 days** before production. An **organization** account (under the LLC) skips that, but needs a free D-U-N-S number, which can take up to 30 days | Secondary: [AppInstitute](https://appinstitute.com/google-play-developer-account), 2026-12-06 |
+| New personal accounts | Must run a closed test with **12 testers for 14 days** before production. Google's pages describe that rule only for personal accounts. An **organization** account (under the LLC) needs a free D-U-N-S number, which can take up to 30 days | Secondary: [AppInstitute](https://appinstitute.com/google-play-developer-account), 2026-12-06; [Going Stellar](https://goingstellar.ro/research/google-play-developer-account-2026-personal-vs-organization), verified 2026-12-05 |
 
 **How hard it is:**
 - **Store compliance is mostly the same work twice:** a privacy policy, the data form (Apple's privacy label, Google's Data safety form), the age declaration, no ad SDKs, and the same claims rules.
