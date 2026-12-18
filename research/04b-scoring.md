@@ -98,7 +98,7 @@ The founder picked 25%. Here is what happens at other weights, with the other si
 **Plainly:**
 - **On market evidence alone (0% founder fit), α still edges ahead.** On those pure market criteria, A scores 6.90, close behind α at 7.25.
 - Even a small founder-fit weight of **10%** flips the lead to A/B.
-- The founder fit for A and B isn't a small tilt. It reflects **distribution the founder already has** (teams, parents, gym floor), which was α's #1 bear point in 06.
+- The founder fit for A and B isn't a small tilt. It reflects **distribution the founder already has** (teams, parents, gym floor), which was α's #1 bear point in 06. *(2026-12-18: no longer true for B; see the addendum below.)*
 
 ## What goes to Phase 5b
 
@@ -110,3 +110,24 @@ The founder picked 25%. Here is what happens at other weights, with the other si
 - **C (self-scout):** despite top founder fit, it ranks #6. It is a B2B, desktop-first, crowded AI category, and Hudl is adding the feature. If the founder wants it anyway, it's a **side project or service** (selling tendency reports), not this iOS subscription.
 
 **Observation for 5b/6b.** A and B share the same core engine: a sport-specific strength and speed plan **counted back from a season-start date**, with in-season and off-season phases. One product could serve both, with the parent-billed teen as one segment and the adult ex-athlete as another. 05b checks whether Volt already does exactly this.
+
+## Addendum 2026-12-18: no team channel
+
+**What changed.** The founder no longer coaches at a school. B's distribution moves from "own team, parents' groups, other coaches" to **paid micro-influencers**. On this file's founder-fit scale, "Can reach them" runs from 10 (direct, free channels) to 1 (would need paid ads to a cold audience). Paid creators sit in between: the audience is warmer than a cold ad, but the reach is bought.
+
+**Rerun.** Script: [`scripts/score2b.py`](scripts/score2b.py). Same weights, seed and ±1 jitter as above. It also includes A's Gap revision from 05b (6 → 5).
+
+| B's "Can reach them" | B founder fit (mean of 9 / reach / 9) | B score | A score | #1 in sensitivity runs (B / A) | Top 3 (B / A) |
+|---|---|---|---|---|---|
+| 8 (before) | 8.67 | 7.21 | 7.04 | 56% / 31% | 96% / 91% |
+| **5** | **7.67** | **6.96** | 7.04 | 33% / 45% | 87% / 92% |
+| **4** | **7.33** | **6.87** | 7.04 | 27% / 49% | 82% / 92% |
+
+Notes:
+- The earlier 7.29 used B's founder fit rounded to 9. Unrounded (8.67), it is 7.21. The order is the same either way.
+- A's own "Can reach them" (7: gym floor, league) is **not** lowered here. If the founder's PT-gym access also ends, A falls by a similar amount.
+
+**Plainly:**
+- **A and B are now a tie.** A leads by 0.08–0.17 points, well inside the ±1 noise. B is still top 3 in 82–87% of runs.
+- The founder chose B. That is a legitimate tiebreaker: founder fit is the reason this round exists. But it is a preference, not evidence. Gate 1 (a paid creator test, [07](07-app-concept.md)) has to supply the evidence.
+- The "distribution the founder already has" argument in the honesty check above **no longer holds for B**. B's remaining founder edge is knowing the buyer and credibility ("a football coach wrote this").
