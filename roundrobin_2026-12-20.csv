@@ -1,5 +1,5 @@
 Bet,Legs,Book,Combined odds,Stake (u),Model hit %,Conservative hit %,Model EV/u,Conservative EV/u,Result
-RR,Jordan Mason + Pat Bryant,BetMGM,+875,0.25,19.7%,15.6%,+0.92,+0.52,Live: Bryant scored; needs Jordan Mason TD on SNF
+RR,Jordan Mason + Pat Bryant,BetMGM,+875,0.25,19.7%,15.6%,+0.92,+0.52,"L (Bryant scored, Jordan Mason no TD; -0.25u)"
 RR,Jordan Mason + Adonai Mitchell,BetMGM,+920,0.25,16.5%,12.4%,+0.68,+0.27,L (Mitchell no TD; -0.25u)
 RR,Pat Bryant + Adonai Mitchell,BetMGM,+1005,0.25,14.5%,12.2%,+0.60,+0.35,L (Mitchell no TD; -0.25u)
 RR,Jordan Mason + Pat Bryant + Adonai Mitchell,BetMGM,+3215,0.25,6.9%,4.9%,+1.28,+0.62,L (Mitchell no TD; -0.25u)
