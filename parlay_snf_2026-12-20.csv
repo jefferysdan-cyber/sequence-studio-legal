@@ -1,2 +1,4 @@
-Bet,Legs,Book,Combined odds,Stake (u),Model hit %,Stress hit %,Fair odds (model),Minimum price to bet,Result
-SGP (2 legs alt),Amon-Ra St. Brown rec yds U74.5 (alt) + Justin Jefferson rec yds U84.5 (alt),Your book (alt prices not verified),NOT VERIFIED - build at book,0.25,29.6%,22.4%,+238,+240 (prefer +270 or better),
+Bet,Legs,Book,Est. DK odds (NOT verified),Model hit %,Stress hit %,Fair odds (model),Minimum price to bet,Counted in record?,Result
+SGP 2 legs (rejected v1),St. Brown rec yds U74.5 + Jefferson rec yds U84.5,-,-,29.6%,22.4%,+238,-,NO - withdrawn,-
+SGP 3 legs (v2),St. Brown rec yds U89.5 (est -176) + Jefferson rec yds U99.5 (est -180) + Jahmyr Gibbs 3+ receptions (est -357),DraftKings (alt prices estimated; check app),+212,35.1%,28.4%,+185,+200 (pass below),NO - informational only,
+SGP 2 legs (v2 smaller),St. Brown rec yds U89.5 + Jefferson rec yds U99.5,DraftKings (alt prices estimated; check app),+144,45.2%,38.8%,+121,+135 (pass below),NO - informational only,
