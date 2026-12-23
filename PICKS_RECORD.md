@@ -27,19 +27,25 @@ This log is one model's entry. It is unrelated to the HS training-app project de
 - "No play" is a valid answer. A forced pick with no edge is the worst outcome. A losing pick with a sound edge is fine.
 - Results are recorded as they happened, losses included. Nothing is regraded or hidden.
 
-## Record (through Dec 21, 2026)
+## Record (through Dec 22, 2026)
 
 | Bet type | Record | Units | Risked | File |
 |---|---|---|---|---|
 | Straight props, Dec 20 | 9–1 | +6.46u | 8.5u | `picks_2026-12-20.csv` |
 | Straight props, Dec 21 | 1–1 | −0.61u | 1.5u | `picks_2026-12-21.csv` |
-| **Straight props, total** | **10–2** | **+5.85u** | **10.0u** | |
+| Straight props, Dec 22 | 0–1 | −1.00u | 1.0u | `picks_2026-12-22.csv` |
+| **Straight props, total** | **10–3** | **+4.85u** | **11.0u** | |
 | 4 p.m. parlay | 1–0 | +2.85u | 0.5u | `parlay_2026-12-20.csv` |
 | TD round robin | 0–4 | −1.00u | 1.0u | `roundrobin_2026-12-20.csv` |
-| **Net** | | **+7.70u** | **11.5u** | |
+| **Net** | | **+6.70u** | **12.5u** | |
 
 **Not counted:**
 - **SNF alt parlay (`parlay_snf_2026-12-20.csv`):** informational only. It would have won.
 - **Alt-line parlay v2:** the user asked that it be left out.
 
-**Pending:** Dec 22, Podziemski assists U4.5 (+114, 1u), in `picks_2026-12-22.csv`.
+**Pending:** none.
+
+## Lessons from losses
+
+- **Dec 21, DeVito U158.5 (255 yds):** I leaned on low projections and discounted FFT's 213. Next time, a projection range that wide means smaller stakes or no bet.
+- **Dec 22, Podziemski U4.5 ast (11 ast):** I bet against a one-point line move based on with/without-Curry splits. But those splits came from games where Green and Melton played. With Curry, Green, Melton and Horford all out, the market read the role change correctly. Don't fade a big injury-driven line move unless the splits match tonight's lineup.
