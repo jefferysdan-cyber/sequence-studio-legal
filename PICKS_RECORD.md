@@ -43,7 +43,7 @@ This log is one model's entry. It is unrelated to the HS training-app project de
 - **SNF alt parlay (`parlay_snf_2026-12-20.csv`):** informational only. It would have won.
 - **Alt-line parlay v2:** the user asked that it be left out.
 
-**Pending:** none.
+**Pending:** Dec 23, Coby White points O19.5 (-114, 1u) and Cooper Flagg rebounds O6.5 (-135, 0.5u), in `picks_2026-12-23.csv`.
 
 ## Lessons from losses
 
