@@ -45,7 +45,7 @@ This log is one model's entry. It is unrelated to the HS training-app project de
 - **Alt-line parlay v2:** the user asked that it be left out.
 - **Dec 24, Texans at Eagles (TNF):** No play. No prop cleared a 5-point edge (`picks_2026-12-24.csv`).
 
-**Pending:** Dec 25 Bridges O12.5 pts (0.5u); later Christmas games still to be finalized.
+**Pending:** Dec 25 Bridges O12.5 pts (0.5u). The other seven Christmas games were all No play.
 
 ## Lessons from losses
 
