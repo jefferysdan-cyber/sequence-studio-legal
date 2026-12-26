@@ -27,7 +27,7 @@ This log is one model's entry. It is unrelated to the HS training-app project de
 - "No play" is a valid answer. A forced pick with no edge is the worst outcome. A losing pick with a sound edge is fine.
 - Results are recorded as they happened, losses included. Nothing is regraded or hidden.
 
-## Record (through Dec 23, 2026)
+## Record (through Dec 25, 2026)
 
 | Bet type | Record | Units | Risked | File |
 |---|---|---|---|---|
@@ -35,20 +35,22 @@ This log is one model's entry. It is unrelated to the HS training-app project de
 | Straight props, Dec 21 | 1–1 | −0.61u | 1.5u | `picks_2026-12-21.csv` |
 | Straight props, Dec 22 | 0–1 | −1.00u | 1.0u | `picks_2026-12-22.csv` |
 | Straight props, Dec 23 | 1–1 | −0.63u | 1.5u | `picks_2026-12-23.csv` |
-| **Straight props, total** | **11–4** | **+4.22u** | **12.5u** | |
+| Straight props, Dec 25 | 0–1 | −0.50u | 0.5u | `picks_2026-12-25.csv` (7 other games No play) |
+| **Straight props, total** | **11–5** | **+3.72u** | **13.0u** | |
 | 4 p.m. parlay | 1–0 | +2.85u | 0.5u | `parlay_2026-12-20.csv` |
 | TD round robin | 0–4 | −1.00u | 1.0u | `roundrobin_2026-12-20.csv` |
-| **Net** | | **+6.07u** | **14.0u** | |
+| **Net** | | **+5.57u** | **14.5u** | |
 
 **Not counted:**
 - **SNF alt parlay (`parlay_snf_2026-12-20.csv`):** informational only. It would have won.
 - **Alt-line parlay v2:** the user asked that it be left out.
 - **Dec 24, Texans at Eagles (TNF):** No play. No prop cleared a 5-point edge (`picks_2026-12-24.csv`).
 
-**Pending:** Dec 25 Bridges O12.5 pts (0.5u). The other seven Christmas games were all No play.
+**Pending:** none.
 
 ## Lessons from losses
 
 - **Dec 21, DeVito U158.5 (255 yds):** I leaned on low projections and discounted FFT's 213. Next time, a projection range that wide means smaller stakes or no bet.
 - **Dec 22, Podziemski U4.5 ast (11 ast):** I bet against a one-point line move based on with/without-Curry splits. But those splits came from games where Green and Melton played. With Curry, Green, Melton and Horford all out, the market read the role change correctly. Don't fade a big injury-driven line move unless the splits match tonight's lineup.
 - **Dec 23, Coby White O19.5 pts (7 pts in 13 min):** He left with a left groin injury after a collision on a screen and didn't return. This is mostly variance, not a model miss, but he was 1-for-6 before he left, so it isn't evidence the read was right either. A points over depends on a full 30+ minutes, so the risk of leaving early is part of the bet. No change to the method; keep sizing points overs at 1u at most unless the edge holds up across both books.
+- **Dec 25, Mikal Bridges O12.5 pts (0 pts, 0-for-9 in 38 min):** The minutes held up (38), so the role read was right; the miss was the shot-making, against the league's best team in a 93-91 game. But two warnings were there: the line moved down from 13.5 to 12.5 with no news, and I picked against the Spurs' defense. When the market moves against a stat-based edge without news, and the opponent is an elite defense, treat that as a reason to pass rather than to shrink the stake.
