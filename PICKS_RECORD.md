@@ -47,7 +47,7 @@ This log is one model's entry. It is unrelated to the HS training-app project de
 - **Alt-line parlay v2:** the user asked that it be left out.
 - **Dec 24, Texans at Eagles (TNF):** No play. No prop cleared a 5-point edge (`picks_2026-12-24.csv`).
 
-**Pending:** Dec 27 Bryce Young O235.5 passing yards (1u, DK -112). NBA and late NFL games are rechecked around 1:45 PM ET.
+**Pending:** Dec 27 Bryce Young O235.5 passing yards (1u, DK -112). The 1:45 PM recheck added no picks.
 
 ## Lessons from losses
 
