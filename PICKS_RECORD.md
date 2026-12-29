@@ -48,7 +48,7 @@ This log is one model's entry. It is unrelated to the HS training-app project de
 - **Alt-line parlay v2:** the user asked that it be left out.
 - **Dec 24, Texans at Eagles (TNF):** No play. No prop cleared a 5-point edge (`picks_2026-12-24.csv`).
 
-**Pending:** none. Dec 28: no plays (`picks_2026-12-28.csv`).
+**Pending:** Dec 29 Desmond Bane O19.5 points (1u, DK -106). Dec 28: no plays (`picks_2026-12-28.csv`).
 
 ## Lessons from losses
 
