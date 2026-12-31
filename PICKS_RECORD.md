@@ -50,7 +50,7 @@ This log is one model's entry. It is unrelated to the HS training-app project de
 - **Alt-line parlay v2:** the user asked that it be left out.
 - **Dec 24, Texans at Eagles (TNF):** No play. No prop cleared a 5-point edge (`picks_2026-12-24.csv`).
 
-**Pending:** none. Dec 30: no plays (`picks_2026-12-30.csv`).
+**Pending:** none. Dec 30: no plays. Dec 31 early games: no plays; evening recheck pending (`picks_2026-12-31.csv`).
 
 ## Lessons from losses
 
