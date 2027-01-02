@@ -50,7 +50,7 @@ This log is one model's entry. It is unrelated to the HS training-app project de
 - **Alt-line parlay v2:** the user asked that it be left out.
 - **Dec 24, Texans at Eagles (TNF):** No play. No prop cleared a 5-point edge (`picks_2026-12-24.csv`).
 
-**Pending:** none. Dec 30, Dec 31 and Jan 1: no plays (`picks_2026-12-30.csv`, `picks_2026-12-31.csv`, `picks_2027-01-01.csv`).
+**Pending:** Jan 2 Harden O18.5 pts, 1.0u (`picks_2027-01-02.csv`). Dec 30, Dec 31 and Jan 1: no plays.
 
 ## Lessons from losses
 
